@@ -54,6 +54,7 @@ PARTS = [
         ('icerikler/10_senin_sesinle_ilk_set.md', 'Senin sesinle: ilk set'),
         ('icerikler/11_bakara_yeni_konular.md', 'Bakara: yeni konular'),
         ('icerikler/12_gundem_kissa_ve_seriler.md', 'Gündem, kıssa ve yeni seriler'),
+        ('icerikler/13_fikirler_ve_notlar.md', 'Fikirler ve notlar'),
         ('icerikler/08_yazarlik_ve_hesap.md', 'Yazarlık ve hesap')]),
 ]
 

@@ -53,6 +53,7 @@ Bu sohbette yazılan diğer bütün içerikler (Bakara, gelenek-ve-din ve carous
 - `10_senin_sesinle_ilk_set.md`: Senin sesinle yazılan ilk altı metin ve Âyetü'l-Kürsî (Soğan, İnek, Buzağı, Faydası da var, Islah, Namaz, Uyuyamadığın gece)
 - `11_bakara_yeni_konular.md`: Bakara'dan 30'a yakın yeni metin (hayat sahnesi, ayet, soru)
 - `12_gundem_kissa_ve_seriler.md`: Evrene sipariş, Efsane Cuma, İbrahim kıssası, "Rahmân'ın kulları" serisi
+- `13_fikirler_ve_notlar.md`: İçerik biçimleri, seri fikirleri, başlık kancaları, video efektleri, çekim notları, beğenilenler ve beğenilmeyenler
 
 ### `birlesik-pdf/`
 Bütün içeriklerin tek PDF'te birleşmiş hali (`Zeriya_Butun_Icerikler.pdf`). Yeni içerik eklenince yeniden üretmek için bu klasörde:
