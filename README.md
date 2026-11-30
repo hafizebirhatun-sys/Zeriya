@@ -49,6 +49,10 @@ Bu sohbette yazılan diğer bütün içerikler (Bakara, gelenek-ve-din ve carous
 - `06_1400_yil_once_bugun.md`: Toplumsal kıssalar, Kârûn, Cumartesi balıkları, Hendek sahipleri, modern putlar, güncel problemler
 - `07_tefekkur_ve_ramazan.md`: Ramazan duyurusu, "Bir ömür bir akşamüstü", Buz satıcısı, Yusuf'un kapıları, gece namazı, şükür
 - `08_yazarlik_ve_hesap.md`: "Eşik" denemesi, öykü, profil stratejisi, çekim notları
+- `09_son_eklenenler.md`: İnek, çocuk ve telefon, yazı tarzı kuralları
+- `10_senin_sesinle_ilk_set.md`: Senin sesinle yazılan ilk altı metin ve Âyetü'l-Kürsî (Soğan, İnek, Buzağı, Faydası da var, Islah, Namaz, Uyuyamadığın gece)
+- `11_bakara_yeni_konular.md`: Bakara'dan 30'a yakın yeni metin (hayat sahnesi, ayet, soru)
+- `12_gundem_kissa_ve_seriler.md`: Evrene sipariş, Efsane Cuma, İbrahim kıssası, "Rahmân'ın kulları" serisi
 
 ### `birlesik-pdf/`
 Bütün içeriklerin tek PDF'te birleşmiş hali (`Zeriya_Butun_Icerikler.pdf`). Yeni içerik eklenince yeniden üretmek için bu klasörde:
@@ -58,6 +62,9 @@ pip install markdown
 python build.py
 node pdf.js
 ```
+
+### `voice.md`
+Yazı sesi kuralları: konuşma dili, "biz" diyerek, bugünden sahneyle başlayıp sonda soruyla biten metinler.
 
 ### `video-sablonlari/`
 Videoların üstüne gelen çizimler ve animasyonlar.
