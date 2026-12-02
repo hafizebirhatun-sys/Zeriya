@@ -1,4 +1,6 @@
-# İNEK: yeni versiyon (konuşma dili, ~70 sn)
+# İNEK: yeni versiyonlar (konuşma dili, ~70 sn)
+
+# Versiyon 1: erteleme (genel)
 
 **Başlık:** Aylardır "başlayacağım" dediğin şey hâlâ yerinde mi?
 
@@ -26,3 +28,31 @@ Peki senin ineğin ne?
 İki buçuk ay sonra Ramazan. Senin "başlarım"ın ne? 👇 Bakara 67–74. Kaydet, akşam tekrar bak. 🤍
 
 **İlk yorum (sen at, sabitle):** Benim ineğim: Kur'an'ı baştan sona anlayarak okumak. Seninki ne?
+
+---
+# Versiyon 2: "İstiyorum ama başlayamıyorum" (tesettür ve namaz, samimi)
+
+**Başlık:** "İstiyorum" diyorsun ama neden hâlâ başlamadın?
+
+## Konuşma
+
+Tesettüre girmek istiyorum, diyorum. Namaz kılmak istiyorum. Yalan değil, gerçekten istiyorum. Ama bir şey var, hep bir şey var. Önce biraz araştırayım. Hangi kıyafetle başlasam, işte ne derler, annem ne düşünür, arkadaşlarım nasıl bakar. Namaz için de öyle: abdesti tam öğreneyim, duaları ezberleyeyim, sonra başlarım. Aylar geçiyor. Hâlâ "istiyorum" diyorum, hâlâ başlamamışım.
+
+Aslında bunu ilk biz yapmıyoruz. Bakara'nın adı da bu yüzden inek.
+
+Musa kavmine diyor ki: Allah bir inek kesmenizi istiyor. Bu kadar. Rastgele bir inek yeterdi. Ama onlar sormaya başlıyor. Nasıl bir inek? Yaşlısı mı, gencisi mi? Rengi ne? Bir daha anlatsana, bize hepsi birbirine benzedi. Her cevapla iş daralıyor, sonunda tarife uyan tek bir inek kalıyor. Ayet şöyle bitiyor: Kestiler, ama neredeyse yapmayacaklardı.
+
+Bence o sorular merak değildi. Korkuydu. Yapamazsam ne olacak, yarım bırakırsam, insanlar ne der. Soru sormak o korkunun daha kibar görünen hâli. Hepimiz biliyoruz zaten, soruların bir yerinde cevap bitiyor, geriye sadece cesaret kalıyor.
+
+Burada mesele bilgi eksikliği değil, mükemmel başlama isteği. Abdesti tam bilmeden de başlanır. Tesettürü kusursuz bir tarzla değil, ilk adımla başlarsın, yol zaten yolda düzelir.
+
+Bu akşam sadece bir vakit namaz kıl, bildiğin kadarıyla, eksik hissetsen bile. Tesettür için de büyük karar verme, sadece bir örtüyü al, aynanın karşısında dene.
+
+Peki senin ineğin ne?
+*(Çok istediğin ama "önce şunu halledeyim" diye ertelediğin şey)*
+
+**Ekrana yaz:** "İstiyorum" demek başlamak değil. Kestiler, ama neredeyse yapmayacaklardı.
+**Kaynak:** Bakara 67–74
+
+## Açıklama
+"Önce şunu öğreneyim" diye ertelediğin bir şey var mı? Hepimizin bir ineği var. 👇 Bakara 67–74. 🤍
