@@ -1,0 +1,28 @@
+# İNEK: yeni versiyon (konuşma dili, ~70 sn)
+
+**Başlık:** Aylardır "başlayacağım" dediğin şey hâlâ yerinde mi?
+
+## Konuşma
+
+Telefonu açıyorum, "düzenli namaz nasıl başlanır" diye bir video. Bitiyor, bir tane daha. Sonra "başlangıç için en iyi kitaplar". İki saat geçmiş. Hiçbir şey yapmadım ama içimde garip bir rahatlık var, sanki yapmışım gibi.
+
+Aslında bunu ilk biz yapmıyoruz. Bakara'nın adı da bu yüzden inek.
+
+Musa kavmine diyor ki: Allah bir inek kesmenizi istiyor. Bu kadar. Rastgele bir inek yeterdi. Ama onlar sormaya başlıyor. Nasıl bir inek? Yaşlısı mı, gencisi mi? Rengi ne? Bir daha anlatsana, bize hepsi birbirine benzedi. Her cevapla iş biraz daha daralıyor, sonunda tarife uyan tek bir inek kalıyor. Ve ayet şöyle bitiyor: Kestiler, ama neredeyse yapmayacaklardı.
+
+Bir de şunu çok kişi bilmez. O inek boşuna kesilmedi. Aralarında bir cinayet işlenmişti, kimse üstüne almıyordu. Allah, ölünün ineğin bir parçasıyla diriltilip katili söylemesini istedi. Bunu şöyle de okuyabiliriz: Her fazladan soru, aslında bir hakkın bir gün daha beklemesiydi.
+
+Burada mesele soru sormak değil, soruyu perde yapmak. Bilmiyorsan sorarsın, çok güzel. Ama bildiğin hâlde soruyorsan, işe yaklaşmıyorsun, işten kaçıyorsun.
+
+Bu akşam ertelediğin şeyin sadece on dakikasını yap. Araştırma yok, başlamak var. İki buçuk ay sonra Ramazan'ı karşılayan kişi, bu akşam başlayan kişi olacak.
+
+Peki senin ineğin ne?
+*(Bildiğin hâlde soru sora sora ertelediğin şey)*
+
+**Ekrana yaz:** Kestiler. Ama neredeyse yapmayacaklardı.
+**Kaynak:** Bakara 67–74
+
+## Açıklama
+İki buçuk ay sonra Ramazan. Senin "başlarım"ın ne? 👇 Bakara 67–74. Kaydet, akşam tekrar bak. 🤍
+
+**İlk yorum (sen at, sabitle):** Benim ineğim: Kur'an'ı baştan sona anlayarak okumak. Seninki ne?
