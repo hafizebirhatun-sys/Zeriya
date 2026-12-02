@@ -58,7 +58,7 @@ Peki senin ineğin ne?
 "Önce şunu öğreneyim" diye ertelediğin bir şey var mı? Hepimizin bir ineği var. 👇 Bakara 67–74. 🤍
 
 ---
-# Versiyon 3: kısa inek, samimi başlangıç ve kapanış (~55 sn)
+# Versiyon 3: kısa inek, samimi başlangıç ve kapanış (~80 sn, kıssanın sebebi ve "Kur'an bize ne diyor" ile)
 
 **Başlık:** Tesettüre de namaza da "istiyorum" diyorsun. Peki neden başlamıyorsun?
 
@@ -68,6 +68,10 @@ Tesettüre girmek istiyorum, diyorum. Namaz kılmak istiyorum. İçimden geliyor
 
 Aslında bunu ilk biz yapmıyoruz. Bakara'nın adı inek, çünkü orada bir kavim var. Onlara sadece bir inek kesin deniyor. Onlar soruyor: nasıl bir inek, rengi ne, bir daha anlat. Her soruyla iş zorlaşıyor. Sonunda yapıyorlar ama ayet diyor ki: neredeyse yapmayacaklardı.
 
+Ve o inek boşuna kesilmedi. Aralarında bir cinayet işlenmişti, kimse üstüne almıyordu. Allah, ineğin bir parçasıyla ölüye vurulmasını söyledi. Ölü dirildi, gerçeği söyledi. Yani her fazladan soru, bir hakkın bir gün daha beklemesiydi.
+
+Peki Kur'an bize bu kıssada ne diyor? İki şey. Birincisi: Allah sade bir emir verdi, onlar zorlaştırdıkça zorlaştı. İkincisi: hemen ardından ayet diyor ki, sonra kalpleriniz katılaştı, taş gibi, hatta taştan daha katı. Bunu şöyle okuyorum: Yapman gerekeni bile bile ertelemek, kalbi yavaş yavaş sertleştiren bir şey olabilir.
+
 Burada mesele soru değil, korku. Soru, korkunun daha kibar hâli.
 
 O yüzden tesettüre başlamak için kusursuz bir hazırlık bekleme, namaza başlamak için tüm duaları ezberlemeyi bekleme. Bu akşam bir vakit kıl, bildiğin kadarıyla. Bir örtüyü al, aynanın karşısında dene. Gerisi yolda düzelir.
@@ -76,4 +80,4 @@ Peki senin ineğin ne?
 *(İstediğin ama "önce şunu halledeyim" diye ertelediğin şey)*
 
 **Ekrana yaz:** Kestiler. Ama neredeyse yapmayacaklardı.
-**Kaynak:** Bakara 67–74
+**Kaynak:** Bakara 67–74 (inek kıssası), Bakara 72–73 (cinayet ve diriliş), Bakara 74 (kalplerin katılaşması)
