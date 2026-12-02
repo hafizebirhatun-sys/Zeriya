@@ -56,3 +56,24 @@ Peki senin ineğin ne?
 
 ## Açıklama
 "Önce şunu öğreneyim" diye ertelediğin bir şey var mı? Hepimizin bir ineği var. 👇 Bakara 67–74. 🤍
+
+---
+# Versiyon 3: kısa inek, samimi başlangıç ve kapanış (~55 sn)
+
+**Başlık:** Tesettüre de namaza da "istiyorum" diyorsun. Peki neden başlamıyorsun?
+
+## Konuşma
+
+Tesettüre girmek istiyorum, diyorum. Namaz kılmak istiyorum. İçimden geliyor, gerçekten. Ama "önce biraz hazırlanayım" diyorum. Hep bir şey eksik, hep bir şey yarım.
+
+Aslında bunu ilk biz yapmıyoruz. Bakara'nın adı inek, çünkü orada bir kavim var. Onlara sadece bir inek kesin deniyor. Onlar soruyor: nasıl bir inek, rengi ne, bir daha anlat. Her soruyla iş zorlaşıyor. Sonunda yapıyorlar ama ayet diyor ki: neredeyse yapmayacaklardı.
+
+Burada mesele soru değil, korku. Soru, korkunun daha kibar hâli.
+
+O yüzden tesettüre başlamak için kusursuz bir hazırlık bekleme, namaza başlamak için tüm duaları ezberlemeyi bekleme. Bu akşam bir vakit kıl, bildiğin kadarıyla. Bir örtüyü al, aynanın karşısında dene. Gerisi yolda düzelir.
+
+Peki senin ineğin ne?
+*(İstediğin ama "önce şunu halledeyim" diye ertelediğin şey)*
+
+**Ekrana yaz:** Kestiler. Ama neredeyse yapmayacaklardı.
+**Kaynak:** Bakara 67–74
