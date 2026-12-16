@@ -62,7 +62,11 @@ Sen derdini kime götürüyorsun?
 
 ## 4. Kader (daha sakin, düşündüren üslup)
 
-Kader deyince aklımıza hep bir yazı geliyor. Sanki biri oturmuş, bizim hayatımızı baştan yazmış da biz de o yazıyı oynuyoruz.
+Gelin kadere farklı bir gözle bakalım.
+
+Belki kader, "sana bir şey yazıldı" demek değildir.
+
+Biz kader deyince hep bir yazı düşünüyoruz. Sanki biri oturmuş, hayatımızı baştan yazmış da biz o yazıyı oynuyoruz.
 
 Peki bir şey soralım. Bir öğretmen, sınıftaki bir öğrencinin sınavda kaç alacağını biliyor olsun. Bilmesi o öğrenciyi kaldırır mı?
 
