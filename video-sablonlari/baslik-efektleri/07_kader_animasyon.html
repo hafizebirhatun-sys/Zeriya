@@ -1,0 +1,73 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="local2.css"><link rel="stylesheet" href="local.css"><style>
+html,body{margin:0;background:#000}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:radial-gradient(ellipse at 50% 45%,#f1e6c8 0%,#e6d5a8 62%,#cdb680 100%)}
+#grain{position:absolute;inset:0;opacity:.18;mix-blend-mode:multiply;background:repeating-linear-gradient(0deg,rgba(90,60,25,.25) 0 1px,transparent 1px 5px),repeating-linear-gradient(90deg,rgba(90,60,25,.15) 0 1px,transparent 1px 7px)}
+#vig{position:absolute;inset:0;box-shadow:inset 0 0 260px rgba(70,40,15,.55)}
+#sc{position:absolute;left:90px;right:90px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;font-family:"EB Garamond",serif;color:#3b2616}
+.l{margin:26px 0;line-height:1.18;font-weight:700;font-size:88px}
+.l.big{font-size:170px;line-height:1.05}.l.huge{font-size:230px;letter-spacing:6px}
+.l.it{font-style:italic;font-weight:500}.l.src{font-family:"Caveat",cursive;font-size:60px;color:#8e2b1c;font-weight:500;margin-top:40px}
+.w{display:inline-block;margin:0 .14em}.hl{color:#8e2b1c}
+#leaf{position:absolute;left:0;top:0;width:150px;height:150px;opacity:0}
+#line{position:absolute;left:50%;bottom:150px;width:260px;height:2px;margin-left:-130px;background:#8e2b1c;opacity:.5}
+</style></head><body><div id="stage"><div id="grain"></div><div id="sc"></div>
+<svg id="leaf" viewBox="0 0 100 100"><path d="M50 4 C80 25 88 60 50 96 C12 60 20 25 50 4Z" fill="#9a5a1c"/><path d="M50 8 L50 96" stroke="#5a3210" stroke-width="2.5" fill="none"/><path d="M50 40 L32 28 M50 55 L68 42 M50 70 L34 58" stroke="#5a3210" stroke-width="1.6" fill="none"/></svg>
+<div id="line"></div><div id="vig"></div></div><script>
+// [süre, [satırlar]] satır: [metin, sınıf]; *vurgu*
+const S=[
+[4.5,[["Bir yaprak düşer dalından.",""]]],
+[4.5,[["Kimse “onu kim düşürdü” diye sormaz.",""]]],
+[4,[["Mevsimdir, rüzgârdır,","it"],["geçer gider.","it"]]],
+[3.8,[["Ama biz düşünce","" ],["hemen soruyoruz:",""]]],
+[4.2,[["*Beni kim düşürdü?*","big"]]],
+[5,[["KADER","huge"],["Gelin farklı bir gözle bakalım.","it"]]],
+[3.8,[["Kader deyince","" ],["aklımıza ne geliyor?",""]]],
+[3,[["Bir *yazı.*","big"]]],
+[4.5,[["Sanki biri hayatımızı baştan yazmış,","" ],["biz de okuyormuşuz.",""]]],
+[4.5,[["“Ne yapayım,","big"],["kaderimde varmış.”","big"]]],
+[4,[["Bu cümleyi ilk kim kurdu?",""]]],
+[3.5,[["*İBLİS*","huge"]]],
+[6,[["“Rabbim, beni azdırdığın için…”","it"],["A'râf 16","src"]]],
+[6,[["Âdem de hata yaptı.","" ],["Ne dedi?",""]]],
+[6.5,[["“Rabbimiz, biz *kendimize* zulmettik.”","it"],["A'râf 23","src"]]],
+[6,[["Aynı hata.","" ],["Biri “sen yazdın” dedi.",""],["Biri “ben yaptım” dedi.",""]]],
+[5,[["Biri kovuldu.","" ],["Biri *tövbeyle* döndü.",""]]],
+[4.5,[["Mesele hata yapmak değil.",""]]],
+[5,[["Mesele, hatadan sonra","" ],["*nereye baktığımız.*",""]]],
+[5.5,[["Bir öğretmen, öğrencisinin","" ],["yarın kopya çekeceğini biliyor.",""]]],
+[4,[["Bilmesi çektirir mi?","big"]]],
+[5.5,[["Bilmek başka,","big"],["*yaptırmak* başka.","big"]]],
+[5.5,[["Allah senin tökezlediğin","" ],["geceleri biliyordu.",""]]],
+[4,[["Bozduğun tövbeleri de.","it"]]],
+[4.5,[["Ve seni *yine de* yarattı.","big"]]],
+[4,[["Bir de kapı bıraktı.","" ]]],
+[4,[["Adı *tövbe.*","huge"]]],
+[6,[["Belki kader,","" ],["“sana bir şey yazıldı”","it"],["demek değildir.",""]]],
+[8,[["Belki:","" ],["“Seni bütün hâllerinle bildim,","it"],["*kapıyı açık bıraktım*”","it"],["demektir.",""]]],
+[8,[["Hatadan sonra","" ],["*İblis* gibi mi konuşuyoruz,","" ],["*Âdem* gibi mi?",""]]],
+[4,[["A'râf 23 · Mülk 14 · Hadid 22","src"]]]
+];
+let T=0;const SC=S.map(s=>{const o={a:T,d:s[0]*0.85,L:s[1]};T+=s[0]*0.85;return o});const TOTAL=T;
+const sc=document.getElementById('sc');
+SC.forEach((s,si)=>{const d=document.createElement('div');d.style.cssText='position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;opacity:0';d.id='s'+si;
+ s.L.forEach(([txt,cl])=>{const l=document.createElement('div');l.className='l '+cl;
+  txt.split(/(\*[^*]+\*)/).forEach(part=>{if(!part)return;const hl=part[0]=='*';(hl?part.slice(1,-1):part).split(' ').filter(Boolean).forEach(w=>{const sp=document.createElement('span');sp.className='w'+(hl?' hl':'');sp.textContent=w;l.appendChild(sp)})});
+  d.appendChild(l)});sc.appendChild(d)});
+const E=x=>1-Math.pow(1-Math.min(1,Math.max(0,x)),3);
+function setT(t){
+ SC.forEach((s,si)=>{const d=document.getElementById('s'+si);const lt=t-s.a;
+  if(lt<-0.01||lt>s.d+0.01){d.style.opacity=0;return}
+  const out=E((s.d-lt)/0.45);d.style.opacity=Math.min(1,out);
+  let wi=0;const nW=d.querySelectorAll('.w').length;const per=Math.min(0.28,(s.d*0.55)/Math.max(1,nW));
+  d.querySelectorAll('.w').forEach(w=>{const st=0.15+wi*per;const k=E((lt-st)/0.4);w.style.opacity=k;w.style.transform=`translateY(${(1-k)*28}px)`;wi++});
+  const ls=d.querySelectorAll('.l');ls.forEach(l=>{l.style.transform=`scale(${1+0.02*lt/s.d})`});
+ });
+ // yaprak: ilk 3 sahne boyunca düşer, sonra "Beni kim düşürdü" sahnesinde yerde
+ const lf=document.getElementById('leaf');const tEnd=SC[4].a+1.0;
+ if(t<tEnd){const k=Math.min(1,t/tEnd);const y=-160+k*(1920-250);const x=540+Math.sin(k*9)*230*(1-k*0.3)-75;const rot=Math.sin(k*9+1)*55+k*120;
+  lf.style.opacity=t<0.3?t/0.3:1;lf.style.transform=`translate(${x}px,${y}px) rotate(${rot}deg)`;
+  lf.style.zIndex=2}else{const k=1;lf.style.transform=`translate(${540+Math.sin(9)*230*0.7-75}px,${1920-250}px) rotate(${Math.sin(10)*55+120}deg)`;const f=E(1-(t-tEnd)/1.2);lf.style.opacity=f;}
+ document.getElementById('line').style.opacity=(t>SC[5].a&&t<SC[5].a+SC[5].d)?.6:0;
+}
+window.TOTAL=TOTAL;document.fonts.ready.then(()=>setT(0));
+</script></body></html>
