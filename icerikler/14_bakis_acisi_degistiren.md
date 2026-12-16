@@ -85,3 +85,31 @@ Belki kader, "sana bir şey yazıldı" demek değildir. Belki "seni bütün hâl
 *(Sen bugüne kadar kaderi bir yük gibi mi taşıdın, yoksa seni bilen birinin sevgisi gibi mi?)*
 
 Kaynak: Mülk 14 ("Yaratan bilmez mi?"), Hadid 22–23
+
+## 5. Kader ve günah (örnekli sürüm)
+
+Gelin kadere farklı bir gözle bakalım.
+
+Belki kader, "sana bir şey yazıldı" demek değildir.
+
+Biz günah işleyince ilk cümlemiz çoğu zaman şu oluyor: "Ne yapayım, kaderimde varmış."
+
+Peki bu cümleyi ilk kim kurdu, biliyor musun?
+
+İblis. Allah ona "secde et" dedi, etmedi. Sonra ne dedi? "Rabbim, beni azdırdığın için..." Yani suçu doğrudan Allah'a attı. "Sen böyle yazdın, ben ne yapayım."
+
+Âdem de hata yaptı. Aynı ağaç, aynı yasak. Ama o ne dedi? "Rabbimiz, biz kendimize zulmettik. Eğer bizi bağışlamazsan hüsrana uğrayanlardan oluruz."
+
+İkisi de hata yaptı. Biri kadere sığındı, biri kapıyı çaldı. Biri kovuldu, biri tövbeyle dönüp seçildi.
+
+Şunu düşün. Bir öğretmen, öğrencinin yarın kopya çekeceğini biliyor. Bilmesi öğrenciyi kopya çektirir mi? Hayır. Öğrenci kendi eliyle çeker. Öğretmen sadece tanıyordur.
+
+Allah'ın bilmesi, bizim yerimize günah işlemesi demek değil. Kader, bahane olarak verilmemiş.
+
+Şimdi asıl güzel olan kısmı var. Allah senin yanlışlarını, tövbeyi bozacağın günleri bile biliyordu. Ve seni yine de yarattı. Çünkü bir kapı da bırakmıştı: tövbe.
+
+Belki kader, "sana bir şey yazıldı" demek değildir. Belki "seni bütün hâllerinle bildim, yine de kapıyı açık bıraktım" demektir.
+
+*(Sen bir hatadan sonra İblis gibi mi konuşuyorsun, Âdem gibi mi?)*
+
+Kaynak: A'râf 12, 16, 23; Hicr 39; Mülk 14
