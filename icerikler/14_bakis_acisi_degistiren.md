@@ -117,3 +117,29 @@ Belki kader, "sana bir şey yazıldı" demek değildir. Belki "seni bütün hâl
 *(Sen bir hatadan sonra İblis gibi mi konuşuyorsun, Âdem gibi mi?)*
 
 Kaynak: A'râf 12, 16, 23; Hicr 39; Mülk 14
+
+## 6. Tevekkül (edebi girişli)
+
+Sabahın en erken saatinde, henüz kimse uyanmamışken, bir kuş yuvasından çıkar. Gagasında hiçbir şey yok. Karnı boş. Önünde de yok bir kese, yok bir sofra.
+
+Yine de çıkar.
+
+Gelin tevekküle farklı bir gözle bakalım.
+
+Biz tevekkül deyince çoğu zaman şunu anlıyoruz: elini kolunu bağlayıp, "Allah büyük, o halleder" deyip oturmak.
+
+Ama Peygamberimiz tevekkülü anlatırken kimi örnek veriyor, biliyor musun? Kuşu. "Allah'a gerçekten tevekkül etseniz, kuşları rızıklandırdığı gibi sizi de rızıklandırırdı. Onlar sabah aç çıkar, akşam tok döner."
+
+Dikkat et. Sabah aç ÇIKAR. Yuvada beklemiyor. Kuşa yem yuvaya düşmüyor.
+
+Bir adam deveyi bağlamadan mescide girmiş, "Allah'a tevekkül ettim" demiş. Peygamberimiz ona demiş ki: "Önce deveni bağla, sonra tevekkül et."
+
+Yani tevekkül, işin başında değil, işin sonunda. Elinden geleni yapıp, sonucu bırakabilmek.
+
+Bir de şu var. Tevekkül, gece huzurla uyuyabilmektir. Çünkü kapıyı kilitledin ve anahtarı da Allah'a verdin.
+
+Belki tevekkül, "ben yapmayayım, Allah yapsın" demek değildir. Belki "ben yapabildiğimi yaptım, yapamadığımı sana bıraktım" demektir.
+
+*(Sen şu an hangi devenin ipini bağlamadan "tevekkül ettim" diyorsun?)*
+
+Kaynak: Tirmizî Zühd 33 (kuş hadisi), Tirmizî Kıyâmet 60 (deve hadisi), Âl-i İmrân 159
