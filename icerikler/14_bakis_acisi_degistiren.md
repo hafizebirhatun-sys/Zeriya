@@ -88,6 +88,10 @@ Kaynak: Mülk 14 ("Yaratan bilmez mi?"), Hadid 22–23
 
 ## 5. Kader ve günah (örnekli sürüm)
 
+Bir yaprak düşer dalından. Kimse "onu kim düşürdü" diye sormaz. Mevsimdir, rüzgârdır, geçer gider.
+
+Ama insan düştüğünde, hemen soruyor: "Kim düşürdü beni?"
+
 Gelin kadere farklı bir gözle bakalım.
 
 Belki kader, "sana bir şey yazıldı" demek değildir.
