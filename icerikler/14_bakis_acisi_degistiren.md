@@ -59,3 +59,25 @@ Bu akşam içindekini birine anlatmadan önce, bir de Allah'a anlat.
 Sen derdini kime götürüyorsun?
 
 (Yûsuf 83–87)
+
+## 4. Kader (daha sakin, düşündüren üslup)
+
+Kader deyince aklımıza hep bir yazı geliyor. Sanki biri oturmuş, bizim hayatımızı baştan yazmış da biz de o yazıyı oynuyoruz.
+
+Peki bir şey soralım. Bir öğretmen, sınıftaki bir öğrencinin sınavda kaç alacağını biliyor olsun. Bilmesi o öğrenciyi kaldırır mı?
+
+Hayır. Bilmek başka, yaptırmak başka.
+
+Bir de şunu düşün. Bir anne, çocuğunun yarın sabah geç kalacağını biliyor. Bildi diye çocuk mu geç kaldı? Çocuk kendi uyudu, kendi uyanamadı. Anne sadece tanıyordu.
+
+Allah'ın bilmesi, bizim yerimize yapması demek değil. Bu yüzden "kaderimde buymuş" dediğimizde aslında bir şeyi karıştırıyoruz. Allah'ın ilmini, kendi sorumluluğumuzun üstüne örtü yapıyoruz.
+
+Şimdi asıl güzel olan kısmı var. Allah senin ne yapacağını biliyordu. Yanlışlarını, tökezlemelerini, vazgeçtiğin geceleri biliyordu. Hatta tövbeyi bozacağın günleri bile. Ve seni yine de yarattı.
+
+Düşünsene. Seni bütün hâllerinle tanıyan biri, hepsini bile bile "ol" dedi.
+
+Belki kader, "sana bir şey yazıldı" demek değildir. Belki "seni bütün hâllerinle bildim ve sevdim" demektir.
+
+*(Sen bugüne kadar kaderi bir yük gibi mi taşıdın, yoksa seni bilen birinin sevgisi gibi mi?)*
+
+Kaynak: Mülk 14 ("Yaratan bilmez mi?"), Hadid 22–23
