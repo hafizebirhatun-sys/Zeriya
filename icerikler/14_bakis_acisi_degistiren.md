@@ -143,3 +143,25 @@ Belki tevekkül, "ben yapmayayım, Allah yapsın" demek değildir. Belki "ben ya
 *(Sen şu an hangi devenin ipini bağlamadan "tevekkül ettim" diyorsun?)*
 
 Kaynak: Tirmizî Zühd 33 (kuş hadisi), Tirmizî Kıyâmet 60 (deve hadisi), Âl-i İmrân 159
+
+## 7. "Kader mahkûmu" demeyelim
+
+Bir insan hapse girer. Neden girer? Çünkü bir hâkim hüküm vermiştir. Artık o kişiye "mahkûm" deriz. Kapı kapanmıştır, yapacak bir şey yoktur.
+
+Biz bazen kendimize de böyle diyoruz: "Ben kaderimin mahkûmuyum."
+
+Peki gerçekten öyle mi?
+
+Kader kelimesi Arapçada "kadar" kökünden gelir, yani ölçü, takdir. Allah her şeyi bir ölçüyle yarattı. Bu bir hapis cezası değil, bir ölçü.
+
+Kur'an'da insana ne deniyor? "Herkes kazandığının karşılığını görür." Bir mahkûma "neden yaptın" diye sorulmaz, çünkü hüküm vardır. Ama bize soruluyor. Demek ki biz mahkûm değiliz, sorumluyuz.
+
+Ve sorumluluk, aslında bir onurdur. Çünkü sana "sen seçebilirsin" demektir.
+
+Şimdi söyleyelim: "Kaderin mahkûmu" değil, "kaderin yolcusu" diyelim. Yol bellidir ama adımı sen atarsın. Mahkûm yerinden kalkamaz. Yolcu kalkar, yürür, hata eder, yolunu düzeltir.
+
+Belki kader, kapalı bir hücre değil, ucu Allah'a çıkan bir yoldur.
+
+*(Sen kendine mahkûm mu diyorsun, yolcu mu?)*
+
+Kaynak: Kamer 49, Bakara 286, Mülk 14
