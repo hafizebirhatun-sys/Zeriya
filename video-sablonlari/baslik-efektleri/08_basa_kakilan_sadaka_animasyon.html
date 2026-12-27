@@ -1,0 +1,82 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="local2.css"><link rel="stylesheet" href="local.css"><style>
+html,body{margin:0;background:#000}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:radial-gradient(ellipse at 50% 45%,#f1e6c8 0%,#e6d5a8 62%,#cdb680 100%);font-family:"EB Garamond",serif;color:#3b2616}
+#vig{position:absolute;inset:0;box-shadow:inset 0 0 260px rgba(70,40,15,.5);pointer-events:none}
+svg{position:absolute;left:0;top:0}
+.cap{position:absolute;left:80px;right:80px;text-align:center;font-weight:700;font-size:84px;line-height:1.2;opacity:0}
+.cap.sm{font-size:64px;font-weight:500;font-style:italic}.cap .hl{color:#8e2b1c}
+.src{font-family:"Caveat",cursive;color:#8e2b1c;font-size:62px}
+</style></head><body><div id="stage">
+<svg width="1080" height="1920" viewBox="0 0 1080 1920" id="svg"></svg>
+<div id="caps"></div><div id="vig"></div></div><script>
+const $=id=>document.getElementById(id);const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const E=x=>1-Math.pow(1-clamp(x),3);const rng=(s)=>{let a=s;return()=>(a=(a*1664525+1013904223)%4294967296)/4294967296};
+// kameralar / başlık metinleri: [başla,bitir,top,html,sınıf]
+const CAPS=[
+[16.2,21,760,'Bakara suresi bunu bir <span class="hl">sahneyle</span> anlatıyor.',''],
+[21.2,28,260,'Düz bir taş.<br>Üstünde toprak.',''],
+[28.6,33,260,'Şiddetli bir yağmur geliyor.',''],
+[33.4,36.6,260,'Geriye ne kalıyor?',''],
+[36.8,40.5,260,'Çırılçıplak <span class="hl">bir taş.</span>',''],
+[40.8,46,640,'Mesele vermek değil.',''],
+[43.2,46.4,860,'Verdikten sonra onu <span class="hl">nasıl taşıdığımız.</span>',''],
+[46.6,51.5,300,'Bu akşam içinde saydığın birini düşün.',''],
+[48.8,51.8,1640,'O sayıyı bırak.','sm'],
+[51.8,58,880,'Senin içinde saydığın <span class="hl">kim?</span>',''],
+];
+const capsEl=$('caps');CAPS.forEach((c,i)=>{const d=document.createElement('div');d.className='cap '+c[4];d.style.top=c[2]+'px';d.innerHTML=c[3];d.id='c'+i;capsEl.appendChild(d)});
+const R=rng(7);const soil=[];for(let i=0;i<260;i++){const x=250+R()*580;const sy=1180-120*Math.sqrt(Math.max(0,1-Math.pow((x-540)/380,2)));soil.push({x,y:sy-R()*34-4,r:7+R()*10,d:R()*1.4,s:R(),c:['#6b4423','#7a5230','#5a381b','#8a6038'][Math.floor(R()*4)]})}
+const rain=[];for(let i=0;i<90;i++)rain.push({x:R()*1200-60,o:R()*1,sp:1300+R()*600,l:50+R()*60});
+const sprouts=[300,390,480,560,640,720,790].map(x=>({x:x+ (R()*20-10),h:50+R()*45}));
+function bubble(x,y,w,h,txt,k,col,tail){return `<g transform="translate(${x},${y}) scale(${k})" opacity="${clamp(k*2)}"><rect x="0" y="0" width="${w}" height="${h}" rx="46" fill="${col}" stroke="#3b2616" stroke-width="4"/><path d="${tail}" fill="${col}" stroke="#3b2616" stroke-width="4"/>${txt}</g>`}
+function t_(x,y,s,sz=54,fill='#3b2616'){return `<text x="${x}" y="${y}" font-family="EB Garamond" font-weight="600" font-size="${sz}" fill="${fill}">${s}</text>`}
+function setT(t){
+ let s='';
+ // A: mesaj balonu 0-7
+ if(t<7.6){const f=clamp((7.6-t)/0.5);const dots=t<1.4;
+  s+=`<g opacity="${Math.min(f,clamp(t/0.3))}">`;
+  s+=`<circle cx="170" cy="700" r="60" fill="#c9a56a" stroke="#3b2616" stroke-width="4"/><text x="170" y="722" font-size="64" text-anchor="middle" font-family="EB Garamond" font-weight="700" fill="#3b2616">?</text>`;
+  if(dots){for(let i=0;i<3;i++){const b=Math.sin(t*9+i*1.2)*8;s+=`<circle cx="${260+i*40}" cy="${700+b}" r="12" fill="#3b2616" opacity=".6"/>`}}
+  else{const k=E((t-1.4)/0.45);s+=bubble(240,570,760,330,t_(50,115,'Hocam, ben ona o kadar',62)+t_(50,195,'iyilik yaptım,',62)+t_(50,275,'şimdi bana böyle yapıyor.',62),k,'#f8efd5','M0 160 L-40 200 L10 215 Z')}
+  s+='</g>'}
+ // B: ikonlar 7.6-16.4
+ if(t>=7.4&&t<16.6){const f=Math.min(clamp((t-7.4)/0.5),clamp((16.6-t)/0.6));s+=`<g opacity="${f}">`;
+  const ic=[[220,'yardım',(c)=>`<path d="M0 -20 C-45 -75 -110 -20 0 70 C110 -20 45 -75 0 -20Z" fill="#b5392b" stroke="#3b2616" stroke-width="4"/>`],[540,'borç',()=>`<circle r="70" fill="#d9b04a" stroke="#3b2616" stroke-width="4"/><circle r="52" fill="none" stroke="#3b2616" stroke-width="3"/><text y="24" font-size="66" text-anchor="middle" font-family="EB Garamond" font-weight="700" fill="#3b2616">₺</text>`],[860,'destek',()=>`<circle cy="-40" r="34" fill="#3b2616"/><path d="M-60 70 C-60 10 60 10 60 70Z" fill="#3b2616"/><path d="M62 10 L112 -20 M62 10 L112 40" stroke="#3b2616" stroke-width="8" stroke-linecap="round"/>`]];
+  ic.forEach((it,i)=>{const k=E((t-7.8-i*0.5)/0.5);const dy=(1-k)*60;s+=`<g transform="translate(${it[0]},${760+dy}) scale(${0.6+0.4*k})" opacity="${k}">${it[2]()}<text y="150" font-size="68" text-anchor="middle" font-family="EB Garamond" font-weight="700" fill="#3b2616">${it[1]}</text></g>`});
+  s+='</g>';
+  if(t>=12.2){const k=E((t-12.2)/0.45);const f2=clamp((16.4-t)/0.5);s+=`<g opacity="${f2}">`+bubble(160,1160,760,210,t_(50,95,'Ben sana o gün şunu',62)+t_(50,170,'yapmıştım…',62),k,'#f4d9d3','M600 210 L640 255 L560 210 Z')+'</g>'}}
+ // D: taş sahnesi 20.6-41
+ if(t>=20.8&&t<41.2){const f=Math.min(clamp((t-20.8)/0.6),clamp((41.2-t)/0.7));
+  s+=`<g opacity="${f}">`;
+  // bulut
+  const cl=E((t-27.8)/1.2)*(t<36?1:E((38-t)/1.5));s+=`<g opacity="${clamp(cl)}" fill="#7c8791" stroke="#3b2616" stroke-width="4"><ellipse cx="400" cy="660" rx="190" ry="85"/><ellipse cx="620" cy="630" rx="220" ry="100"/><ellipse cx="760" cy="680" rx="160" ry="75"/></g>`;
+  // zemin
+  s+=`<rect x="0" y="1380" width="1080" height="540" fill="#9a7b4a" opacity=".5"/><line x1="0" y1="1380" x2="1080" y2="1380" stroke="#3b2616" stroke-width="4"/>`;
+  // taş
+  s+=`<ellipse cx="540" cy="1180" rx="380" ry="120" fill="#8d8f93" stroke="#3b2616" stroke-width="5"/><ellipse cx="470" cy="1140" rx="140" ry="40" fill="#a9abae" opacity=".7"/>`;
+  // toprak parçacıkları + filiz
+  const grow=E((t-22.5)/2.2);const wash=clamp((t-31.2)/3.3);
+  sprouts.forEach((sp,i)=>{const g=grow*(1-clamp((wash*2.2)-0.15*i));if(g<=0)return;const sy=1180-120*Math.sqrt(Math.max(0,1-Math.pow((sp.x-540)/380,2)))-14;const w=Math.sin(t*3+i)*3*wash*8;
+   s+=`<g transform="translate(${sp.x+w*2},${sy}) scale(${g})" opacity="${1-wash*0.4}"><path d="M0 0 L0 ${-sp.h}" stroke="#4d7f2c" stroke-width="7" stroke-linecap="round"/><ellipse cx="-16" cy="${-sp.h+8}" rx="20" ry="9" fill="#5e9a37" transform="rotate(-30 -16 ${-sp.h+8})"/><ellipse cx="16" cy="${-sp.h+8}" rx="20" ry="9" fill="#5e9a37" transform="rotate(30 16 ${-sp.h+8})"/></g>`});
+  const soilK=E((t-21.6)/1.0);
+  soil.forEach(p=>{const w=clamp((wash*1.25)-p.d*0.35);const away=(p.x-540)/380;const x=p.x+away*260*w+Math.sin(w*6+p.s*9)*8;const y=p.y+Math.pow(w,1.6)*(420-p.y*0.1+ (1380-p.y)*0.05);const o=(1-clamp((w-0.4)/0.45))*soilK;if(o<=0)return;
+   s+=`<circle cx="${x}" cy="${Math.min(y,1388)}" r="${p.r}" fill="${p.c}" opacity="${o}"/>`});
+  // yağmur
+  const ra=clamp((t-28.3)/1.0)*(1-clamp((t-35.2)/1.6));
+  if(ra>0)rain.forEach(r=>{const y=((t*r.sp+r.o*2000)%1900)-60;const x=r.x+ (y*0.25);s+=`<line x1="${x}" y1="${y}" x2="${x-12}" y2="${y+r.l}" stroke="#4f7fa8" stroke-width="5" stroke-linecap="round" opacity="${0.75*ra}"/>`});
+  // çamur birikintisi
+  const mud=wash>0?E(wash)*1:0;s+=`<ellipse cx="${540+mud*60}" cy="1395" rx="${200*mud}" ry="${22*mud}" fill="#6b4423" opacity="${0.6*mud*(1-clamp((t-38)/2))}"/>`;
+  s+='</g>'}
+ // F: sayma defteri 46.2-52
+ if(t>=46.4&&t<52.2){const f=Math.min(clamp((t-46.4)/0.6),clamp((52.2-t)/0.6));s+=`<g opacity="${f}"><rect x="190" y="760" width="700" height="520" rx="12" fill="#fbf5e1" stroke="#3b2616" stroke-width="5" transform="rotate(-1.5 540 1020)"/>`;
+  for(let i=0;i<5;i++){const k=E((t-47-i*0.25)/0.3);if(k>0)s+=`<line x1="${300+i*95}" y1="${880}" x2="${300+i*95}" y2="${880+190*k}" stroke="#3b2616" stroke-width="12" stroke-linecap="round"/>`}
+  for(let i=0;i<4;i++){const k=E((t-48.4-i*0.2)/0.3);if(k>0)s+=`<line x1="${300+i*95}" y1="${1110}" x2="${300+i*95}" y2="${1110+110*k}" stroke="#3b2616" stroke-width="12" stroke-linecap="round"/>`}
+  const st=E((t-49.1)/0.7);if(st>0)s+=`<line x1="${240}" y1="${1000}" x2="${240+600*st}" y2="${1100-100*st}" stroke="#8e2b1c" stroke-width="14" stroke-linecap="round"/>`;
+  s+='</g>'}
+ // G: son soru süsü 51.8-58: halka
+ if(t>=51.8){const k=E((t-51.8)/0.8);s+=`<g opacity="${k}"><line x1="340" y1="1130" x2="740" y2="1130" stroke="#8e2b1c" stroke-width="3" opacity=".6"/><text x="540" y="1290" text-anchor="middle" font-family="Caveat" font-size="58" fill="#8e2b1c">(Yardım ettiğin ama hâlâ hatırladığın biri)</text><text x="540" y="1700" text-anchor="middle" font-family="Caveat" font-size="58" fill="#8e2b1c">Bakara 263–264</text></g>`}
+ $('svg').innerHTML=s;
+ CAPS.forEach((c,i)=>{const d=$('c'+i);const o=Math.min(clamp((t-c[0])/0.5),clamp((c[1]-t)/0.5));d.style.opacity=o;d.style.transform=`translateY(${(1-o)*24}px)`});
+}
+window.TOTAL=58;document.fonts.ready.then(()=>setT(0));
+</script></body></html>
