@@ -264,3 +264,30 @@ Senin "doğruyu söylüyorum" dediğin kişi kim?
 (Kırdığını bile bile söylediğin biri)
 
 Kaynak: Bakara 83, Tâhâ 43–44, Buhârî ve Müslim (güzel söz sadakadır)
+
+## 11. Kunduracı ve ressam (çizmeyi aşma)
+
+Hocam, yorumlarda herkes herkesin her şeyini biliyor.
+
+Bir video çekiyorsun, altında on kişi hem hukuk, hem tıp, hem din konusunda ders veriyor. Biz de bazen o on kişiden biri oluyoruz.
+
+Anlatılır ki bir ressam, yeni bitirdiği tablosunu halka göstermiş. Bir kunduracı tabloya bakmış ve şöyle demiş: "Şu çizmenin bağcığı yanlış, bunu hiç böyle yapmazlar."
+
+Ressam dinlemiş, düzeltmiş. Teşekkür bile etmiş. Çünkü kunduracı çizmeden anlıyor.
+
+Ertesi gün kunduracı tekrar gelmiş. Bu sefer pantolona, kemere, tablonun geri kalanına da laf etmeye başlamış.
+
+Ressam gülümsemiş ve şunu söylemiş: "Kunduracısın, çizmeyi aşma."
+
+Aslında bunu ilk biz fark etmiyoruz. Kur'an'da da şöyle deniyor: "Bilmediğin şeyin peşine düşme."
+
+Burada mesele eleştirmemek değil. Ressam eleştiriyi dinledi. Mesele, kimin hangi alanda konuştuğu.
+
+Bu akşam bir konuda yorum yapmadan önce kendine sor: Bu konuda ben kunduracı mıyım, yoksa çizmeden başka bir şeye mi laf ediyorum?
+
+Peki senin çizmen ne?
+*(En iyi bildiğin, hakkında konuşmaya en çok hakkın olan şey)*
+
+Kaynak: İsrâ 36, Âl-i İmrân 104
+
+*Not: Bu hikâye antik çağda ressam Apelles'e atfedilir ("kunduracı çizmesinden öteye geçmesin" sözünün kaynağı); 19. yüzyıl ressamı Delacroix'ya bağlanması sonradan anlatılan bir versiyon. Videoda ressamın adını söyleme, "bir ressam" de, "anlatılır ki" diye başla.*
