@@ -7,52 +7,52 @@
 Dinden sandığımız şeylerin bir kısmı dinden değil. Bazısı dinin tam tersi. Dinleyin.
 
 Gelenek der ki: "Kız evlenip gitti, tarla kardeşinde kalsın."
-Din der ki: "Anne babanın bıraktığından kadınlara da pay vardır." *(Nisâ 7)*
+Ayet der ki: "Anne babanın bıraktığından kadınlara da pay vardır." *(Nisâ 7)*
 
 Gelenek der ki: Başlık parası babaya verilir.
-Din der ki: Mehir kadının kendisinindir. *(Nisâ 4)*
+Ayet der ki: Mehir kadının kendisinindir. *(Nisâ 4)*
 
 Gelenek der ki: "Babası verdi, iş bitti."
-Peygamberimiz ﷺ der ki: "Kız, izni alınmadan evlendirilmez."
+Hadis der ki: "Kız, izni alınmadan evlendirilmez."
 
 Gelenek der ki: "İnşallah oğlan olur."
-Kur'an kız doğunca yüzü kararan babayı anlatır ve onu kınar. *(Nahl 58–59)*
+Ayet böyle anlatır: Kız doğunca yüzü kararan babayı kınar. *(Nahl 58–59)*
 
 Gelenek der ki: "Dul kadın" bir damgadır.
-Peygamberimizin ﷺ ilk evlendiği kadın, Hz. Hatice, dul bir kadındı.
+Sünnet böyle: Peygamberimizin ﷺ ilk evlendiği kadın, Hz. Hatice, dul bir kadındı.
 
 Gelenek der ki: "Kadın çalışmaz."
-Hz. Hatice Mekke'nin en büyük tüccarlarındandı. Peygamberimiz onun kervanında çalıştı.
+Sünnet böyle: Hz. Hatice Mekke'nin en büyük tüccarlarındandı. Peygamberimiz onun kervanında çalıştı.
 
 Gelenek der ki: "Kız okuyup ne olacak?"
-Peygamberimiz ﷺ der ki: "İlim öğrenmek her Müslümana farzdır."
+Hadis der ki: "İlim öğrenmek her Müslümana farzdır."
 
 Gelenek der ki: "Kadının camide ne işi var?"
-Peygamberimiz ﷺ der ki: "Allah'ın kadın kullarını Allah'ın mescitlerinden men etmeyin."
+Hadis der ki: "Allah'ın kadın kullarını Allah'ın mescitlerinden men etmeyin."
 
 Gelenek der ki: "Erkek adam ağlamaz."
-Peygamberimiz ﷺ oğlu İbrahim vefat edince ağladı ve dedi ki: "Göz yaşarır, kalp hüzünlenir."
+Sünnet böyle: Peygamberimiz ﷺ oğlu İbrahim vefat edince ağladı ve dedi ki: "Göz yaşarır, kalp hüzünlenir."
 
 Gelenek der ki: Borç harç düğün yapılır, altınlar yarışır.
-Peygamberimiz ﷺ der ki: "En bereketli nikâh, masrafı en az olandır."
+Hadis der ki: "En bereketli nikâh, masrafı en az olandır."
 
 Gelenek der ki: Cenaze evi taziyeye gelenlere yemek verir.
-Sünnet der ki: Hz. Cafer şehit olunca Peygamberimiz ﷺ dedi ki: "Cafer'in ailesine yemek yapın, başlarına bir acı geldi."
+Sünnet böyle: Hz. Cafer şehit olunca Peygamberimiz ﷺ dedi ki: "Cafer'in ailesine yemek yapın, başlarına bir acı geldi."
 
 Gelenek der ki: "Devletin malı deniz, yemeyen domuz."
-Din der ki: "Kim bir şey aşırırsa, kıyamet günü aşırdığı şeyle gelir." *(Âl-i İmrân 161)*
+Ayet der ki: "Kim bir şey aşırırsa, kıyamet günü aşırdığı şeyle gelir." *(Âl-i İmrân 161)*
 
 Gelenek der ki: "Töre böyle."
-Kur'an der ki: "Kim bir cana kıyarsa, bütün insanları öldürmüş gibi olur." *(Mâide 32)*
+Ayet der ki: "Kim bir cana kıyarsa, bütün insanları öldürmüş gibi olur." *(Mâide 32)*
 
 Gelenek der ki: Bebeğe nazar boncuğu, kapıya nal.
-Peygamberimiz ﷺ der ki: "Nazar haktır." Ama koruyan boncuk değil, Felak ve Nâs.
+Hadis der ki: "Nazar haktır." Ama koruyan boncuk değil, Felak ve Nâs.
 
 Ama yanlış anlamayın, geleneklerimizin çoğu çok güzel.
 
-Misafir gelince sofrayı kurarız. Peygamberimiz ﷺ der ki: "Allah'a ve âhiret gününe inanan misafirine ikram etsin."
-Komşuya tabak götürürüz. Peygamberimiz ﷺ der ki: "Çorba pişirdiğinde suyunu çoğalt, komşularına da ver."
-Büyüğün elini öper, yerini veririz. Peygamberimiz ﷺ der ki: "Küçüğümüze merhamet etmeyen, büyüğümüze saygı göstermeyen bizden değildir."
+Misafir gelince sofrayı kurarız. Hadis der ki: "Allah'a ve âhiret gününe inanan misafirine ikram etsin."
+Komşuya tabak götürürüz. Hadis der ki: "Çorba pişirdiğinde suyunu çoğalt, komşularına da ver."
+Büyüğün elini öper, yerini veririz. Hadis der ki: "Küçüğümüze merhamet etmeyen, büyüğümüze saygı göstermeyen bizden değildir."
 Bayramda küsleri barıştırır, hasta ziyaretine gideriz.
 
 Bunlar gelenek de, din de. İkisi aynı yönde.
