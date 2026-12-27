@@ -21,9 +21,6 @@ Ayet böyle anlatır: Kız doğunca yüzü kararan babayı kınar. *(Nahl 58–5
 Gelenek der ki: "Dul kadın" bir damgadır.
 Sünnet böyle: Peygamberimizin ﷺ ilk evlendiği kadın, Hz. Hatice, dul bir kadındı.
 
-Gelenek der ki: "Kadın çalışmaz."
-Sünnet böyle: Hz. Hatice Mekke'nin en büyük tüccarlarındandı. Peygamberimiz onun kervanında çalıştı.
-
 Gelenek der ki: "Kız okuyup ne olacak?"
 Hadis der ki: "İlim öğrenmek her Müslümana farzdır."
 
