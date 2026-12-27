@@ -198,3 +198,34 @@ Sen son öfkeni patlattın mı, bağladın mı?
 (Patlatmak: içine atıp birikmesine izin vermek. Bağlamak: farkında olup yönetmek.)
 
 Kaynak: Âl-i İmrân 134
+
+## 9. Başa kakılan sadaka (taş, toprak, su ile)
+
+[Elinde düz bir taş ya da tabak, yanında toprak ve bir bardak su]
+
+Hocam ben ona o kadar iyilik yaptım, şimdi bana böyle yapıyor.
+
+Bunu hepimiz bir kez demişizdir. Bir yardım yapıyoruz, borç veriyoruz, birinin yanında duruyoruz. Sonra bir gün sırası gelince hatırlatıyoruz. Hatırlatmasak bile yüzümüzden belli oluyor.
+
+Aslında bunu ilk biz yapmıyoruz. Bakara suresinde Allah bunu bir sahneyle anlatıyor. Bak, ben de yapıyorum.
+
+[Taşın üstüne toprak dök, parmağınla düzelt]
+
+Düz bir taş. Üstünde toprak. Dışarıdan bakınca verimli bir tarla gibi.
+
+[Suyu üstüne yavaşça dök, toprak akıp gitsin]
+
+Şiddetli bir yağmur geliyor. Ne kalıyor? Çırılçıplak bir taş.
+
+Ayet de aynen bunu söylüyor: Başa kakmak ve eziyet etmek, verdiğini böyle boşa çıkarıyor. Toprak sandığın şey, aslında taşın üstünde duran ince bir tabakaymış.
+
+Burada mesele vermek değil. Mesele, verdikten sonra o vermeyi nasıl taşıdığımız.
+
+Bu akşam içinde saydığın birini düşün. Ona yaptığın iyiliği bir daha hatırlama, o sayıyı bırak.
+
+[Taşı göster]
+
+Peki senin içinde saydığın kim?
+(Yardım ettiğin ama hâlâ hatırladığın biri)
+
+Kaynak: Bakara 263–264
