@@ -48,6 +48,16 @@ Kur'an der ki: "Kim bir cana kıyarsa, bütün insanları öldürmüş gibi olur
 Gelenek der ki: Bebeğe nazar boncuğu, kapıya nal.
 Peygamberimiz ﷺ der ki: "Nazar haktır." Ama koruyan boncuk değil, Felak ve Nâs.
 
+Ama yanlış anlamayın, geleneklerimizin çoğu çok güzel.
+
+Misafir gelince sofrayı kurarız. Peygamberimiz ﷺ der ki: "Allah'a ve âhiret gününe inanan misafirine ikram etsin."
+Komşuya tabak götürürüz. Peygamberimiz ﷺ der ki: "Çorba pişirdiğinde suyunu çoğalt, komşularına da ver."
+Büyüğün elini öper, yerini veririz. Peygamberimiz ﷺ der ki: "Küçüğümüze merhamet etmeyen, büyüğümüze saygı göstermeyen bizden değildir."
+Bayramda küsleri barıştırır, hasta ziyaretine gideriz.
+
+Bunlar gelenek de, din de. İkisi aynı yönde.
+Mesele geleneğe karşı olmak değil. Gelenek dinle çatıştığında hangisini seçeceğimizi bilmek.
+
 Ve hepsinin altındaki o cümle: "Atalarımızdan böyle gördük."
 Kur'an cevap verdi: "Ya ataları hiçbir şey düşünemeyen ve doğru yolu bulamayan kimseler idiyseler?" *(Bakara 170)*
 
