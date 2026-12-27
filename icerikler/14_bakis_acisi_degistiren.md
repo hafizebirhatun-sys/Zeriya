@@ -229,3 +229,38 @@ Peki senin içinde saydığın kim?
 (Yardım ettiğin ama hâlâ hatırladığın biri)
 
 Kaynak: Bakara 263–264
+
+## 10. Güzel konuş (şeker ve tuz suyu ile)
+
+[Önünde iki bardak su, bir kaşık şeker, bir kaşık tuz]
+
+"Ben açık sözlüyüm, lafı dolandıramam."
+
+Bunu hepimiz duyduk, belki de biz söyledik. Doğruyu söylüyoruz deyip kırıyoruz. Karşımızdaki sessizleşiyor, biz de haklı olduğumuzu düşünüyoruz.
+
+Aslında bunu ilk biz yapmıyoruz. Bakara suresinde İsrailoğullarından alınan sözler sayılırken bir cümle var: "İnsanlara güzel söyleyin." Hepsine, sadece sevdiklerimize değil.
+
+Hz. Musa ve Harun Fir'avn'a gönderilirken de Allah ona yumuşak söz söyleyin diyor. Zulmün en çok olduğu adama bile.
+
+[Birinci bardağa tuz at, karıştır]
+
+Bu, kırarak söylenen doğru. Aynı su, aynı bardak.
+
+[İkinci bardağa şeker at, karıştır]
+
+Bu da güzel söylenen doğru.
+
+[Önce tuzlu suyu yudumla, yüzünü ekşit. Sonra şekerli suyu yudumla]
+
+İkisi de su. Ama hangisini içmek istersin?
+
+Burada mesele doğruyu söylememek değil. Mesele, doğrunun kulağa nasıl girdiği. Doğru kırarak söylenince karşıdakinin kulağı kapanıyor. Peygamberimiz de güzel sözün sadaka olduğunu söylemiş.
+
+Bu akşam birine söyleyeceğin sert bir şeyi önce kendine sor: Bunu duyan kapıyı mı açar, kapatır mı?
+
+[Şekerli bardağı göster]
+
+Senin "doğruyu söylüyorum" dediğin kişi kim?
+(Kırdığını bile bile söylediğin biri)
+
+Kaynak: Bakara 83, Tâhâ 43–44, Buhârî ve Müslim (güzel söz sadakadır)
