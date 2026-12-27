@@ -165,3 +165,36 @@ Belki kader, kapalı bir hücre değil, ucu Allah'a çıkan bir yoldur.
 *(Sen kendine mahkûm mu diyorsun, yolcu mu?)*
 
 Kaynak: Kamer 49, Bakara 286, Mülk 14
+
+## 8. Öfkelerini yutanlar (balonlu)
+
+[Balonu şişirmeye başla, her cümlede bir nefes]
+
+Biri bir şey söylüyor, "tamam" diyorsun. (üfle)
+Biri haksızlık ediyor, sesini çıkarmıyorsun. (üfle)
+Bir şey daha, bir şey daha... (üfle, üfle)
+
+[Balon gergin, dur, kameraya bak, 2 sn sessizlik]
+
+Biz buna sabır diyoruz. Ama içeride bir şey şişiyor.
+
+[Balonu patlat]
+
+Bir gün biri sadece "günaydın" diyor, biz patlıyoruz.
+
+Aslında bunu ilk biz yapmıyoruz. Âl-i İmrân'da Allah'ın sevdiği insanlar sayılırken şöyle deniyor: "Öfkelerini yutanlar."
+
+[Yeni balonu şişir, düğümle]
+
+Arapçada bu kelime, su tulumunu ağzına kadar doldurup ağzını sıkıca bağlamak demek. Havası yok olmuyor. Ama taşmıyor.
+
+Burada mesele öfkelenmemek değil. Mesele, öfkenin sana ne yaptıracağına senin karar vermen.
+
+Bu akşam sinirlendiğin ilk şeyde cevap vermeden önce üç nefes al. Sonra konuş ya da konuşma.
+
+[Balonu göster]
+
+Sen son öfkeni patlattın mı, bağladın mı?
+(Patlatmak: içine atıp birikmesine izin vermek. Bağlamak: farkında olup yönetmek.)
+
+Kaynak: Âl-i İmrân 134
