@@ -5,6 +5,7 @@ Sümeyye başka bir şey demediği sürece geçerli.
 **Ses**
 - Konuşma dili, "biz" diyerek ("gireriz, sıkılırız, bırakamayız"). Suçlayan "sen" değil, kendini de içine alan ses.
 - Kitabi ve robotik cümle yok. "Aslında", "ya", "böyle şeyler" gibi konuşurken gelen sözler kalabilir.
+- Kıssa anlatımında "diyor, yapıyordu, sürekli" gibi şimdiki zaman kalıplarını art arda kullanma. Geçmiş zamanla, "dedi, yaptılar, cevap verdiler" diye anlat.
 - Slogan gibi kapanış, "Ben bunu okuyunca…", "Peki bu bana ne diyor?", "Fark ettin mi?" yok.
 
 **Sıra**
