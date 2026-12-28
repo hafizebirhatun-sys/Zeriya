@@ -13,21 +13,23 @@ ITEMS=[
 ]
 TOTAL=13; END=46.9
 css=FONTS+f'''
-.pp{{background:{noise()},{blotch()},#ecdfc3;box-shadow:inset 0 0 50px rgba(110,70,30,.5);clip-path:{torn()}}}
-.pg{{background:{noise()},{blotch()},#d3c7ae;box-shadow:inset 0 0 50px rgba(110,70,30,.5);clip-path:{torn()}}}
+.pp{{background:{noise()},{blotch()},#f3e2b4;box-shadow:inset 0 0 50px rgba(110,70,30,.5);clip-path:{torn()}}}
+.pg{{background:{noise(.12)},#4a3626;box-shadow:inset 0 0 40px rgba(0,0,0,.45);clip-path:{torn()};border-bottom:0}}
+.pa{{background:{noise(.14)},#f7d46a;box-shadow:inset 0 0 40px rgba(150,90,10,.45);clip-path:{torn()}}}
+.pr{{background:{noise(.12)},#b3231b;box-shadow:inset 0 0 40px rgba(60,0,0,.5);clip-path:{torn()}}}
 *{{margin:0;padding:0;box-sizing:border-box}}html,body{{width:1080px;height:1920px;overflow:hidden;background:transparent}}
 .a{{position:absolute;opacity:0;will-change:transform,opacity}} .t{{font-family:'EB Garamond',serif;color:{INK}}} .b{{font-weight:700}} .i{{font-style:italic;font-weight:500}} .acc{{color:{ACC}}}
 .p{{filter:drop-shadow(0 10px 16px rgba(0,0,0,.5))}}
 .tag{{left:110px;width:860px}}
 #sub{{position:absolute;left:50px;right:50px;top:1560px;text-align:center;font:700 54px/1.25 'EB Garamond';color:#fff8ec;text-shadow:0 3px 0 rgba(0,0,0,.65),0 0 22px rgba(0,0,0,.75);opacity:0}}
-#sub span{{background:rgba(30,20,12,.5);padding:6px 18px;border-radius:14px;box-decoration-break:clone;-webkit-box-decoration-break:clone}}
+#sub span{{background:rgba(20,10,5,.7);padding:6px 18px;border-radius:14px;box-decoration-break:clone;-webkit-box-decoration-break:clone}}
 '''
 els=''
 for n,it in enumerate(ITEMS):
-    els+=f'''<div class="a tag p" id="g{n}"><div class="t pg" style="padding:20px 30px;transform:rotate(-1.5deg)"><div class="b" style="font-size:26px;letter-spacing:4px;opacity:.65">GELENEK</div><div class="i" style="font-size:46px;line-height:1.1"><span style="position:relative;display:inline-block">{it[4]}<i class="strike" style="position:absolute;left:-6px;right:-6px;top:55%;height:7px;border-radius:4px;background:{ACC};transform:rotate(-1.2deg) scaleX(0);transform-origin:left"></i></span></div></div></div>
-<div class="a tag p" id="o{n}"><div class="t pp" style="padding:20px 30px;transform:rotate(1.2deg)"><div class="b acc" style="font-size:26px;letter-spacing:4px">{it[5]}</div><div class="b" style="font-size:48px;line-height:1.1">{it[6]}</div></div></div>'''
-els+=f'''<div class="a p" id="title" style="left:90px;width:900px"><div class="t pp" style="padding:24px 34px;text-align:center;transform:rotate(-1deg)"><div class="b" style="font-size:56px;line-height:1.1">Dinden sandığın şeylerin <span class="acc">kaçı</span> gerçekten dinden?</div></div></div>
-<div class="a p" id="cnt" style="left:50px;top:70px"><div class="t b pp" id="cntv" style="padding:14px 26px;font-size:54px;line-height:1;transform:rotate(-2deg)">1<span style="font-size:32px;opacity:.7"> / {TOTAL}</span></div></div>
+    els+=f'''<div class="a tag p" id="g{n}"><div class="t pg" style="padding:20px 30px;transform:rotate(-1.5deg);color:#f7ead0"><div class="b" style="font-size:28px;letter-spacing:5px;color:#ffb199">GELENEK</div><div class="i" style="font-size:48px;line-height:1.1;color:#f7ead0"><span style="position:relative;display:inline-block">{it[4]}<i class="strike" style="position:absolute;left:-6px;right:-6px;top:55%;height:7px;border-radius:4px;background:#ff5a47;transform:rotate(-1.2deg) scaleX(0);transform-origin:left"></i></span></div></div></div>
+<div class="a tag p" id="o{n}"><div class="t pa" style="padding:20px 30px;transform:rotate(1.2deg)"><div class="b" style="display:inline-block;font-size:28px;letter-spacing:4px;color:#fff3da;background:#a3201a;padding:2px 16px;border-radius:6px">{it[5]}</div><div class="b" style="font-size:52px;line-height:1.1;margin-top:6px;color:#2a160a">{it[6]}</div></div></div>'''
+els+=f'''<div class="a p" id="title" style="left:90px;width:900px"><div class="t pr" style="padding:24px 34px;text-align:center;transform:rotate(-1deg)"><div class="b" style="font-size:58px;line-height:1.1;color:#fff3da">Dinden sandığın şeylerin <span style="color:#ffd35a">kaçı</span> gerçekten dinden?</div></div></div>
+<div class="a p" id="cnt" style="left:50px;top:70px"><div class="t b pr" id="cntv" style="padding:14px 26px;font-size:56px;line-height:1;color:#fff3da;transform:rotate(-2deg)">1<span style="font-size:32px;opacity:.7"> / {TOTAL}</span></div></div>
 <div id="sub"></div>'''
 SUBS=[]
 for it in ITEMS:
