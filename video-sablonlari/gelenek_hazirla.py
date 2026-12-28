@@ -8,9 +8,13 @@ DUR={'9598':46.9,'9602':24.03,'9604':40.95,'9606':65.72}
 GAP,PRE,POST=0.40,0.12,0.18
 LEAD={}  # giriş boşluğu yok: başlık ilk konuşmanın üstünde çıkar
 # IMG_9606: sürçmeli/tekrarlı denemeler atılır; 'Ya atalarınız…' için yalnızca son temiz çekim (58.2-63.3)
-KEEPW={'9606':[(2.2,12.3),(13.1,20.8),(21.0,29.1),(58.2,63.3)]}
+KEEPW={}
+# IMG_9606 elle seçilen aralıklar (nazar, 'atalarımızdan böyle gördük', '1400 yıl önce' son çekim, 'Ya atalarınız' son çekim)
+EXPL={'9606':[(2.40,12.35),(13.25,20.85),(25.72,29.25),(58.2,63.4)]}
 iv=[]  # (klip, bas, bit)
 for f,k in CLIPS:
+    if k in EXPL:
+        iv+=[(k,a,b) for a,b in EXPL[k]]; continue
     ws=[w for s in TR[k] for w in s[3]]
     if k in KEEPW: ws=[w for w in ws if any(lo<=w[1]<hi for lo,hi in KEEPW[k])]
     groups=[[ws[0]]]
