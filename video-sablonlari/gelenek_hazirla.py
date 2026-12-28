@@ -17,6 +17,14 @@ for f,k in CLIPS:
         a=max(0,g[0][1]-PRE); b=min(DUR[k],g[-1][2]+POST)
         if gi==0 and k in LEAD: a=LEAD[k][0]
         iv.append((k,a,b))
+# elle kesilecek yerler (ağız sürçmeleri): IMG_9604 5.62-7.42 'altınlar yaşar.. Ya.' + boşluk
+CUTS={'9604':[(5.62,7.42)]}
+_n=[]
+for k,a,b in iv:
+    for c0,c1 in CUTS.get(k,[]):
+        if a<c0 and b>c1: _n.append((k,a,c0)); a=c1
+    _n.append((k,a,b))
+iv=_n
 # başlangıç noktaları
 pos=0;mp=[]
 for k,a,b in iv: mp.append((k,a,b,pos)); pos+=b-a
