@@ -10,7 +10,7 @@ LEAD={}  # giriş boşluğu yok: başlık ilk konuşmanın üstünde çıkar
 # IMG_9606: sürçmeli/tekrarlı denemeler atılır; 'Ya atalarınız…' için yalnızca son temiz çekim (58.2-63.3)
 KEEPW={}
 # IMG_9606 elle seçilen aralıklar (nazar, 'atalarımızdan böyle gördük', '1400 yıl önce' son çekim, 'Ya atalarınız' son çekim)
-EXPL={'9606':[(2.40,12.35),(13.25,20.85),(25.72,29.25),(58.2,63.4)]}
+EXPL={'9606':[(2.40,4.90),(5.31,12.35),(13.25,20.85),(25.72,29.25),(58.2,63.4)]}
 iv=[]  # (klip, bas, bit)
 for f,k in CLIPS:
     if k in EXPL:
