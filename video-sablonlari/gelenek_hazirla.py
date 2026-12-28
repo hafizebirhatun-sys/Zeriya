@@ -2,11 +2,11 @@
 # Kullanım: python3 gelenek_hazirla.py   -> ornek/gelenek_ham.mp4 + gelenek_timing.json
 import json,subprocess,os
 U='/root/.claude/uploads/cc4715fe-f315-5271-8587-33af6c547878/'
-CLIPS=[('9fe98a92-IMG_9598.mp4','9598'),('a5a570df-IMG_9602.mp4','9602')]
+CLIPS=[('9fe98a92-IMG_9598.mp4','9598'),('a5a570df-IMG_9602.mp4','9602'),('b8d5ae7c-IMG_9604.mp4','9604')]
 TR=json.load(open('/tmp/claude-0/-home-user-Zeriya/cc4715fe-f315-5271-8587-33af6c547878/scratchpad/m/tr.json'))
-DUR={'9598':46.9,'9602':24.03}
+DUR={'9598':46.9,'9602':24.03,'9604':40.95}
 GAP,PRE,POST=0.40,0.12,0.18
-LEAD={'9598':(4.7,7.08)}  # başlık için konuşmasız kısa giriş
+LEAD={}  # giriş boşluğu yok: başlık ilk konuşmanın üstünde çıkar
 iv=[]  # (klip, bas, bit)
 for f,k in CLIPS:
     ws=[w for s in TR[k] for w in s[3]]
@@ -29,9 +29,11 @@ def M(k,t):
     return TOTAL
 # maddeler: (klip, gs, os, oe)
 ITEMS=[('9598',7.2,12.5,16.3),('9598',16.9,19.6,22.2),('9598',22.7,26.1,28.9),('9598',29.1,32.2,35.8),('9598',37.4,41.0,45.5),
-       ('9602',3.3,6.3,9.7),('9602',13.4,16.6,21.4)]
+       ('9602',3.3,6.3,9.7),('9602',13.4,16.6,21.4),
+       ('9604',2.4,10.4,13.9),('9604',14.5,18.5,22.7),('9604',22.7,26.9,31.7),('9604',32.3,34.9,39.7)]
 T=[(M(k,g),M(k,o),M(k,o),M(k,e)) for k,g,o,e in ITEMS]
 T=[(g,o,o,e) for g,_,o,e in T]
+T[0]=(2.8,)+T[0][1:]  # ilk simge başlık kaybolunca gelir
 SUBTXT=[("Gelenek der ki: kız evlenip gitti, tarla erkek kardeşlerinde kalsın.","Ayet der ki: anne babanın bıraktığından kadınlara da pay vardır."),
 ("Gelenek der ki: başlık parası babaya verilir.","Ayet der ki: mehir kadının kendisinindir."),
 ("Gelenek der ki: babası kızı verdi, iş bitti.","Hadis der ki: kızın izni alınmadan evlendirilmez."),
@@ -40,10 +42,15 @@ SUBTXT=[("Gelenek der ki: kız evlenip gitti, tarla erkek kardeşlerinde kalsın
 ("Gelenek der ki: kız okuyup ne olacak?","Hadis der ki: ilim öğrenmek her Müslüman'a farzdır."),
 ("Gelenek der ki: kadının camide ne işi var?",None)]
 SUBS=[]
-for n,((k,g,o,e),(gt,ot)) in enumerate(zip(ITEMS,SUBTXT)):
+for n,((k,g,o,e),(gt,ot)) in enumerate(zip(ITEMS[:7],SUBTXT)):
     SUBS.append([round(M(k,g),2),round(M(k,o),2),gt])
     if ot: SUBS.append([round(M(k,o),2),round(M(k,e)+0.15,2),ot])
-SUBS+= [[round(M('9602',16.6),2),round(M('9602',19.4),2),"Hadis der ki: Allah'ın kadın kullarını"],[round(M('9602',19.4),2),round(M('9602',21.4)+0.2,2),"Allah'ın mescitlerinden men etmeyin."]]
+EXTRA=[('9602',16.6,19.4,"Hadis der ki: Allah'ın kadın kullarını"),('9602',19.4,21.6,"Allah'ın mescitlerinden men etmeyin."),
+('9604',2.4,5.8,"Gelenek der ki: borç harç düğün yapılır,"),('9604',5.8,10.4,"altınlar yarışır, gösterişler yapılır."),('9604',10.4,14.0,"Hadis der ki: en bereketli nikâh, masrafı en az olandır."),
+('9604',14.5,18.5,"Gelenek der ki: cenaze evi, taziyeye gelenlere yemek verir."),('9604',18.5,22.8,"Sünnette ise: cenazeye gelenler, taziye evine yemek getirir."),
+('9604',22.7,26.9,"Gelenek der ki: devletin malı deniz, yemeyen domuz."),('9604',26.9,29.5,"Ayet der ki: kim bir şey aşırırsa,"),('9604',29.5,31.9,"kıyamet günü aşırdığı şeyle gelir."),
+('9604',32.3,34.9,"Gelenek der ki: töremiz böyle."),('9604',34.9,37.2,"Ayet der ki: kim bir cana kıyarsa,"),('9604',37.2,39.9,"bütün insanları öldürmüş gibi olur.")]
+for k,a,b,t in EXTRA: SUBS.append([round(M(k,a),2),round(M(k,b),2),t])
 json.dump({'T':T,'SUBS':SUBS,'END':TOTAL},open('gelenek_timing.json','w'),ensure_ascii=False)
 # ffmpeg birleştirme
 inp=[];fc=[]

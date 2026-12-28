@@ -4,11 +4,11 @@ from themes import DEFS,noise,torn
 FONTS=open('fonts/local.css').read()+open('fonts/local2.css').read()
 INK='#2a160a'; CR='#d0261c'; GO='#f7c948'; GN='#2f9a4a'
 _J=json.load(open('gelenek_timing.json',encoding='utf-8')); T=[tuple(x) for x in _J['T']]; ENDT=_J['END']
-SRC=["NİSÂ 7","NİSÂ 4","HADİS","NAHL 58–59","SÜNNET","HADİS","HADİS"]
+SRC=["NİSÂ 7","NİSÂ 4","HADİS","NAHL 58–59","SÜNNET","HADİS","HADİS","HADİS","SÜNNET","ÂL-İ İMRÂN 161","MÂİDE 32"]
 SUBS=_J['SUBS']
 # (emojiler, boyut) soldaki gelenek / sağdaki ayet
-G=[("👨‍🌾🌾",120),("💰➡️👴",84),("🤝👧❓",76),("👦➡️🎉",84),("👩🚫",130),("👧📚❓",80),("🕌🚫👩",84)]
-O=[("👩‍🌾🌾👨‍🌾",78),("💰➡️👰",84),("👧💬✅",76),("👧➡️😡",84),("💍❤️",130),("📖👧✅",80),("🕌✅👩",84)]
+G=[("👨‍🌾🌾",120),("💰➡️👴",84),("🤝👧❓",76),("👦➡️🎉",84),("👩🚫",130),("👧📚❓",80),("🕌🚫👩",84),("💍💸🎊",78),("🏠➡️🍲",84),("🏛️💰😏",78),("📜⚔️",84)]
+O=[("👩‍🌾🌾👨‍🌾",78),("💰➡️👰",84),("👧💬✅",76),("👧➡️😡",84),("💍❤️",130),("📖👧✅",80),("🕌✅👩",84),("💍🌿✅",80),("🍲➡️🏠",84),("🏛️💰🚫",78),("🕊️🌍❤️",78)]
 D=340
 def badge(side,n):
     left,sz=(G[n] if side=='g' else O[n])
