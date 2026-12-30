@@ -75,7 +75,7 @@ def sel(rs): return '+'.join(f"between(t,{a},{b})" for a,b in rs) or '0'
 img=Image.new('RGB',(1080,1920));px=img.load()
 for y in range(1920):
     for x in range(1080):
-        d=min(1,((x-540)**2+(y-700)**2)**.5/1300); px[x,y]=(int(226-72*d),int(92-46*d),int(32-16*d))
+        d=min(1,((x-540)**2+(y-700)**2)**.5/1300); px[x,y]=(int(240-60*d),int(100-50*d),int(30-16*d))
 img.save('ornek/cream.png')
 mk=Image.new('L',(1320,1320),0);ImageDraw.Draw(mk).ellipse((0,0,1319,1319),fill=255);mk.resize((330,330),Image.LANCZOS).save('ornek/mask.png')
 fc=("[0:v]split=4[a][b][c][d];[b]eq=brightness=0.0[bl];[c]hue=s=0,eq=contrast=1.1[gr];"
