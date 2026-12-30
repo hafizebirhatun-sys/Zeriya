@@ -28,11 +28,11 @@ def cream(title1,title2,rows,a,b,k,check=None):
     html=f'<div class="ct"><span class="ci">{title1}</span><br><span class="cb">{title2}</span></div>'
     el(html,a,b,'up')
     for i,(tx,t) in enumerate(rows):
-        h=f'<div class="row" style="top:{610+i*ROWP}px"><b>{i+1:02d}</b><span>{tx}</span>'+('<svg class="rk" viewBox="0 0 60 60"><path class="ck" pathLength="1" d="M14 31 L25 42 L46 17" stroke="#2f9a4a" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>' if check else '')+'</div>'
+        h=f'<div class="row" style="top:{690+i*ROWP}px"><b>{i+1:02d}</b><span>{tx}</span>'+('<svg class="rk" viewBox="0 0 60 60"><path class="ck" pathLength="1" d="M14 31 L25 42 L46 17" stroke="#2f9a4a" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>' if check else '')+'</div>'
         el(h,m(k,t),b,'slide',m(k,check) if check else None)
 ROWP=92
 cream("Dindar sanılan","ŞEYLER",[("Kapalı mı?",9.5),("Namaz kılıyor mu?",10.4),("Sakalı var mı?",11.6),("Kaç hatim indirdi?",13.0),("Sosyal medyada ne paylaşıyor?",14.2)],m(A,9.5),m(A,17.9),A,check=17.0)
-ROWP=80
+ROWP=76
 cream("Asıl","İYİLİK",[("Ahirete inanmak",23.0),("Kitaba inanmak",23.7),("Peygamberlere inanmak",24.4),("Yetimlere vermek",25.7),("Yoksullara vermek",26.2),("Yolda kalmışa vermek",26.7),("İsteyene vermek",27.7)],m(B,21.0),m(B,28.9),B)
 # 3 not kartları (bulanık sahne)
 def card(lbl,tx,a,b,top,left,rot,w=520):
@@ -58,7 +58,7 @@ el('<div class="stamp g">BİRİ ÖTEKİNİN YERİNE GEÇMEZ</div>',m(B,34.6),m(B
 a=m(B,36.3)
 el(f'<div class="h1">{hl("Mesele şekil değil")}</div>',a,END,'pop')
 for tx,t,lf in [("namaz",38.6,60),("oruç",39.1,290),("hac",39.6,480)]: el(f'<div class="pill" style="left:{lf}px">{tx}</div>',m(B,t),END,'up')
-el('<div class="h2" style="top:470px">NE YAPTIRDI?</div>',m(B,40.3),END,'pop')
+el('<div class="h2" style="top:610px">NE YAPTIRDI?</div>',m(B,40.3),END,'pop')
 # ---- altyazı parçaları (<=3 kelime) ----
 CH=[]
 for a,b,t in SUBS:
@@ -75,40 +75,40 @@ def sel(rs): return '+'.join(f"between(t,{a},{b})" for a,b in rs) or '0'
 img=Image.new('RGB',(1080,1920));px=img.load()
 for y in range(1920):
     for x in range(1080):
-        d=min(1,((x-540)**2+(y-700)**2)**.5/1300); px[x,y]=(int(253-14*d),int(245-34*d),int(224-62*d))
+        d=min(1,((x-540)**2+(y-700)**2)**.5/1300); px[x,y]=(int(226-72*d),int(92-46*d),int(32-16*d))
 img.save('ornek/cream.png')
 mk=Image.new('L',(1320,1320),0);ImageDraw.Draw(mk).ellipse((0,0,1319,1319),fill=255);mk.resize((330,330),Image.LANCZOS).save('ornek/mask.png')
-fc=("[0:v]split=4[a][b][c][d];[b]eq=brightness=-0.14:contrast=0.95[bl];[c]hue=s=0,eq=contrast=1.1[gr];"
+fc=("[0:v]split=4[a][b][c][d];[b]eq=brightness=-0.05[bl];[c]hue=s=0,eq=contrast=1.1[gr];"
  f"[a][bl]overlay=enable='{sel(BLUR)}'[x1];[x1][gr]overlay=enable='{sel(GRAY)}'[x2];[x2][1:v]overlay=enable='{sel(CREAM)}'[x3];"
  "[d]crop=600:600:240:640,scale=330:330,format=rgba[f];[f][2:v]alphamerge[fa];"
- f"[x3][fa]overlay=700:330:enable='{sel(CREAM)}'[o]")
-subprocess.run(['ffmpeg','-y','-loglevel','error','-i','ornek/b177_ham.mp4','-loop','1','-i','ornek/cream.png','-loop','1','-i','ornek/mask.png','-filter_complex',fc,'-map','[o]','-map','0:a','-c:v','libx264','-crf','17','-preset','fast','-pix_fmt','yuv420p','-c:a','copy','-t',str(END),'ornek/b177_base.mp4'],check=True)
+ f"[x3][fa]overlay=700:400:enable='{sel(CREAM)}'[o]")
+subprocess.run(['ffmpeg','-y','-loglevel','error','-i','ornek/b177_ham_g.mp4','-loop','1','-i','ornek/cream.png','-loop','1','-i','ornek/mask.png','-filter_complex',fc,'-map','[o]','-map','0:a','-c:v','libx264','-crf','17','-preset','fast','-pix_fmt','yuv420p','-c:a','copy','-t',str(END),'ornek/b177_base.mp4'],check=True)
 # ---- HTML ----
 html=''.join(f'<div class="e" id="e{i}">{h}</div>' for i,(h,a,b,k,x) in enumerate(EL))
 EV=[[i,a,b,k,x] for i,(h,a,b,k,x) in enumerate(EL)]
-ring=''.join(f'<div class="ring" id="ring{i}" style="left:{700-8}px;top:{330-8}px"></div>' for i in range(1))
+ring=''.join(f'<div class="ring" id="ring{i}" style="left:{700-8}px;top:{400-8}px"></div>' for i in range(1))
 css=open('fonts/local.css').read()+open('fonts/local2.css').read()+open('fonts/local3.css').read()+'''
 *{margin:0;padding:0;box-sizing:border-box}html,body{width:1080px;height:1920px;overflow:hidden;background:transparent}
 .e{position:absolute;left:0;top:0;width:1080px;height:1920px;opacity:0;pointer-events:none}
-.h1{position:absolute;left:60px;right:60px;top:262px;font:italic 700 84px/1.15 'Cormorant Garamond';color:#fff;text-shadow:0 4px 18px rgba(0,0,0,.45)}
-.hl{background:rgba(58,110,215,.78);padding:0 14px;border-radius:6px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
-.h2{position:absolute;left:60px;right:60px;top:372px;font:700 118px/1 'Oswald';color:#fff;letter-spacing:-1px;text-shadow:0 6px 24px rgba(0,0,0,.5)}
-.h2.big{top:520px;font-size:200px;color:#fff;text-align:center;left:0;right:0}
-.ct{position:absolute;left:70px;top:330px;width:600px;line-height:1.05;color:#6b3a07}
-.ci{font:italic 700 82px 'Cormorant Garamond'}.cb{font:700 100px 'Oswald';text-transform:uppercase;color:#a56b0c}
+.h1{position:absolute;left:60px;right:60px;top:400px;font:italic 700 84px/1.15 'Cormorant Garamond';color:#fff;text-shadow:0 4px 18px rgba(0,0,0,.45)}
+.hl{background:rgba(210,78,22,.94);padding:0 14px;border-radius:6px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.h2{position:absolute;left:60px;right:60px;top:510px;font:700 118px/1 'Oswald';color:#fff;letter-spacing:-1px;text-shadow:0 6px 24px rgba(0,0,0,.5)}
+.h2.big{top:640px;font-size:200px;color:#fff;text-align:center;left:0;right:0}
+.ct{position:absolute;left:70px;top:400px;width:600px;line-height:1.05;color:#fff1d6}
+.ci{font:italic 700 82px 'Cormorant Garamond'}.cb{font:700 100px 'Oswald';text-transform:uppercase;color:#ffc65c}
 .row{position:absolute;left:70px;right:70px;height:70px;border-radius:16px;background:#fff;box-shadow:0 6px 18px rgba(120,80,10,.18);display:flex;align-items:center;gap:18px;padding:0 22px;font:500 38px 'Oswald';color:#2a160a}
-.row b{font:700 24px 'Oswald';color:#b07a14;width:36px}.rk{margin-left:auto;width:42px;height:42px}
-.ring{position:absolute;width:346px;height:346px;border-radius:50%;border:8px solid #fff;box-shadow:0 10px 28px rgba(120,80,10,.35)}
-.card{position:absolute;background:#fbf7ee;border-radius:22px;padding:22px 30px 26px;box-shadow:0 14px 34px rgba(0,0,0,.35);color:#1d1208}
-.card i{display:block;font:500 26px 'Oswald';font-style:normal;color:#d9772b;margin-bottom:6px}
+.row b{font:700 24px 'Oswald';color:#c2481b;width:36px}.rk{margin-left:auto;width:42px;height:42px}
+.ring{position:absolute;width:346px;height:346px;border-radius:50%;border:8px solid #ffd9a0;box-shadow:0 10px 28px rgba(60,20,5,.5)}
+.card{position:absolute;background:#fffaf0;border:6px solid #e8923a;border-radius:22px;padding:22px 30px 26px;box-shadow:0 14px 34px rgba(0,0,0,.35);color:#1d1208}
+.card i{display:block;font:500 26px 'Oswald';font-style:normal;color:#c2481b;margin-bottom:6px}
 .card p{font:700 50px/1.12 'Oswald'}
-.src{position:absolute;left:150px;right:150px;top:330px;background:#fbf7ee;border-radius:26px;padding:30px 44px 34px;box-shadow:0 16px 40px rgba(0,0,0,.4);text-align:center;color:#1d1208}
+.src{position:absolute;left:150px;right:150px;top:450px;background:#fbf7ee;border-radius:26px;padding:30px 44px 34px;box-shadow:0 16px 40px rgba(0,0,0,.4);text-align:center;color:#1d1208}
 .src i{font:500 30px 'Oswald';font-style:normal;color:#d9772b;letter-spacing:3px}.src h3{font:italic 700 76px 'Cormorant Garamond';margin-top:6px}.src .n{font:700 190px/1 'Oswald'}.src .n span{font:italic 700 60px 'Cormorant Garamond';margin-left:10px}
-.stamp{position:absolute;left:0;right:0;top:700px;text-align:center;font:700 84px 'Oswald';color:#ff4a3d;-webkit-text-stroke:2px #5a0b06;letter-spacing:2px;text-shadow:0 6px 20px rgba(0,0,0,.5);transform:rotate(-4deg)}
-.stamp.g{color:#ffd45a;font-size:60px;-webkit-text-stroke:2px #3a2503}
-.pill{position:absolute;top:610px;padding:8px 34px;border-radius:40px;background:#fff;font:500 50px 'Oswald';color:#1d1208;box-shadow:0 8px 22px rgba(0,0,0,.35)}
+.stamp{position:absolute;left:0;right:0;top:850px;text-align:center;font:700 84px 'Oswald';color:#ff4a3d;-webkit-text-stroke:2px #5a0b06;letter-spacing:2px;text-shadow:0 6px 20px rgba(0,0,0,.5);transform:rotate(-4deg)}
+.stamp.g{color:#ffc65c;font-size:60px;-webkit-text-stroke:2px #3a2503}
+.pill{position:absolute;top:760px;padding:8px 34px;border-radius:40px;background:#fff;font:500 50px 'Oswald';color:#1d1208;box-shadow:0 8px 22px rgba(0,0,0,.35)}
 #sub{position:absolute;left:50px;right:160px;top:1262px;text-align:center;font:500 64px/1.1 'Oswald';color:#fff;text-shadow:0 3px 14px rgba(0,0,0,.65),0 0 3px rgba(0,0,0,.5);opacity:0}
-#sub b{font-weight:700}#sub s{text-decoration:none;opacity:.55}
+#sub b{font-weight:700;color:#ffc65c}#sub s{text-decoration:none;opacity:.55}
 .strike{position:absolute;height:9px;background:#ff4a3d;border-radius:5px;transform-origin:left}
 '''
 js='''const EV=%s,CH=%s;
