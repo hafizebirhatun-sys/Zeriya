@@ -1,5 +1,5 @@
 # Bakara 177 videosu: emojisiz, kelime kartı + çizilen tik/çarpı animasyonu + kelime kelime vurgulu altyazı.
-# Önce bakara177.py (ham video + timing), sonra bu dosya -> b177_overlay.html
+# Önce bakara177.py (ham video + timing), sonra bu dosya -> b177c_overlay.html
 import json,re
 from themes import DEFS
 T=json.load(open('b177_timing.json')); MP=T['MP']; SUBS=T['SUBS']; END=T['END']
@@ -26,9 +26,9 @@ for gi,(k,a,b,chips,big) in enumerate(G):
     for tx,kind,t,x in chips:
         ch.append([f'c{ci}',round(M(k,t),2),round(M(k,x),2) if x else None]);
         ic=''
-        if kind=='ok': ic='<svg class="ic" viewBox="0 0 60 60"><circle cx="30" cy="30" r="27" fill="#2f9a4a" stroke="#2a160a" stroke-width="5"/><path class="ck" pathLength="1" d="M16 31 L26 41 L45 18" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>'
-        if kind=='bad': ic='<svg class="ic" viewBox="0 0 60 60"><circle cx="30" cy="30" r="27" fill="#d0261c" stroke="#2a160a" stroke-width="5"/><path class="ck" pathLength="1" d="M19 19 L41 41 M41 19 L19 41" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round"/></svg>'
-        xs='<svg class="xs" viewBox="0 0 100 100" preserveAspectRatio="none"><path class="xp" pathLength="1" d="M4 8 L96 92" stroke="#d0261c" stroke-width="7" stroke-linecap="round" fill="none"/><path class="xp" pathLength="1" d="M96 8 L4 92" stroke="#d0261c" stroke-width="7" stroke-linecap="round" fill="none"/></svg>' if x else ''
+        if kind=='ok': ic='<svg class="ic" viewBox="0 0 60 60"><circle cx="30" cy="30" r="27" fill="#2a160a" stroke="#2a160a" stroke-width="5"/><path class="ck" pathLength="1" d="M16 31 L26 41 L45 18" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+        if kind=='bad': ic='<svg class="ic" viewBox="0 0 60 60"><circle cx="30" cy="30" r="27" fill="#2a160a" stroke="#2a160a" stroke-width="5"/><path class="ck" pathLength="1" d="M19 19 L41 41 M41 19 L19 41" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round"/></svg>'
+        xs='<svg class="xs" viewBox="0 0 100 100" preserveAspectRatio="none"><path class="xp" pathLength="1" d="M4 8 L96 92" stroke="#ff1744" stroke-width="8" stroke-linecap="round" fill="none"/><path class="xp" pathLength="1" d="M96 8 L4 92" stroke="#ff1744" stroke-width="8" stroke-linecap="round" fill="none"/></svg>' if x else ''
         html+=f'<div class="chip {kind}{" big" if big else ""}" id="c{ci}">{ic}<span>{tx}</span>{xs}</div>'
         ci+=1
     GR.append([round(M(k,a),2),round(M(k,b),2),ch,big])
@@ -44,9 +44,9 @@ for gi,(k,a,b,chips,big) in enumerate(G):
     inner=''
     for tx,kind,t,x in chips:
         ic=''
-        if kind=='ok': ic='<svg class="ic" viewBox="0 0 60 60"><circle cx="30" cy="30" r="27" fill="#2f9a4a" stroke="#2a160a" stroke-width="5"/><path class="ck" pathLength="1" d="M16 31 L26 41 L45 18" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>'
-        if kind=='bad': ic='<svg class="ic" viewBox="0 0 60 60"><circle cx="30" cy="30" r="27" fill="#d0261c" stroke="#2a160a" stroke-width="5"/><path class="ck" pathLength="1" d="M19 19 L41 41 M41 19 L19 41" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round"/></svg>'
-        xs='<svg class="xs" viewBox="0 0 100 100" preserveAspectRatio="none"><path class="xp" pathLength="1" d="M4 8 L96 92" stroke="#d0261c" stroke-width="7" stroke-linecap="round" fill="none"/><path class="xp" pathLength="1" d="M96 8 L4 92" stroke="#d0261c" stroke-width="7" stroke-linecap="round" fill="none"/></svg>' if x else ''
+        if kind=='ok': ic='<svg class="ic" viewBox="0 0 60 60"><circle cx="30" cy="30" r="27" fill="#2a160a" stroke="#2a160a" stroke-width="5"/><path class="ck" pathLength="1" d="M16 31 L26 41 L45 18" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+        if kind=='bad': ic='<svg class="ic" viewBox="0 0 60 60"><circle cx="30" cy="30" r="27" fill="#2a160a" stroke="#2a160a" stroke-width="5"/><path class="ck" pathLength="1" d="M19 19 L41 41 M41 19 L19 41" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round"/></svg>'
+        xs='<svg class="xs" viewBox="0 0 100 100" preserveAspectRatio="none"><path class="xp" pathLength="1" d="M4 8 L96 92" stroke="#ff1744" stroke-width="8" stroke-linecap="round" fill="none"/><path class="xp" pathLength="1" d="M96 8 L4 92" stroke="#ff1744" stroke-width="8" stroke-linecap="round" fill="none"/></svg>' if x else ''
         inner+=f'<div class="chip {kind}{" big" if big else ""}" id="c{ci}">{ic}<span>{tx}</span>{xs}</div>'; ci+=1
     html+=f'<div class="grp" id="g{gi}">{inner}</div>'
 # altyazı: kelime başına zaman (harf uzunluğuna göre)
@@ -59,13 +59,13 @@ css=open('fonts/local.css').read()+open('fonts/local2.css').read()+'''
 *{margin:0;padding:0;box-sizing:border-box}html,body{width:1080px;height:1920px;overflow:hidden;background:transparent}
 .grp{position:absolute;left:40px;width:1000px;top:260px;display:flex;flex-wrap:wrap;justify-content:center;gap:22px 20px;opacity:0}
 .chip{position:relative;display:flex;align-items:center;gap:14px;padding:12px 30px 12px 22px;border-radius:22px;border:6px solid #2a160a;background:#fff3da;box-shadow:9px 9px 0 #2a160a;font:800 54px/1 'Baloo 2';color:#2a160a;opacity:0;white-space:nowrap}
-.chip.ok{background:#c9f2cd}.chip.bad{background:#ffd0ca}.chip.gold{background:#f7c948}.chip.plain{background:#fff3da}
+.chip.ok{background:#35e06f}.chip.ok:nth-of-type(5n+2){background:#4dd8ff}.chip.ok:nth-of-type(5n+3){background:#ff7ad9}.chip.ok:nth-of-type(5n+4){background:#ffb020}.chip.ok:nth-of-type(5n+5){background:#b388ff}.chip.bad{background:#ff4d5e}.chip.bad span{color:#fff}.chip.gold{background:#ffe100}.chip.plain{background:#ffffff}
 .chip.big{font-size:96px;padding:16px 44px;border-radius:30px;box-shadow:12px 12px 0 #2a160a}
 .chip.plain:not(.big){padding:12px 30px}
 .ic{width:56px;height:56px;flex:none}.big .ic{width:84px;height:84px}
 .xs{position:absolute;left:-4%;top:-8%;width:108%;height:116%;pointer-events:none}
 #sub{position:absolute;left:40px;right:150px;top:1285px;text-align:center;font:800 62px/1.12 'Baloo 2';color:#fff;-webkit-text-stroke:12px #1a0f08;paint-order:stroke fill;opacity:0;filter:drop-shadow(0 6px 8px rgba(0,0,0,.5))}
-#sub .w{display:inline-block;margin:0 .13em;transition:none}
+#sub .w{display:inline-block;margin:0 .26em;transition:none}
 '''
 js='''const GR=%s,SW=%s;
 window.ready=document.fonts.ready.then(()=>{document.querySelectorAll('.ck,.xp').forEach(p=>{p.style.strokeDasharray=1;p.style.strokeDashoffset=1;});});
@@ -81,8 +81,8 @@ window.setT=function(t){
  const s=SW.find(x=>t>=x[0]&&t<=x[1]),sub=$('sub');
  if(s){const key=SW.indexOf(s);if(key!==lastSub){sub.innerHTML=s[2].map((w,j)=>`<span class="w" id="w${j}">${w[0]}</span>`).join(' ');lastSub=key;}
   s[2].forEach((w,j)=>{const e=$('w'+j),nx=j+1<s[2].length?s[2][j+1][1]:s[1];const act=t>=w[1]&&t<nx,done=t>=nx;
-   e.style.color=act?'#f7c948':'#fff';const q=cl((t-w[1])/0.18);e.style.transform=act?`scale(${1+0.16*back(q)}) translateY(${-4*back(q)}px)`:'scale(1)';e.style.opacity=(t>=w[1]-0.0)?1:0.55;});
+   e.style.color=act?'#ffe100':'#fff';const q=cl((t-w[1])/0.18);e.style.transform=act?`scale(${1+0.16*back(q)}) translateY(${-4*back(q)}px)`:'scale(1)';e.style.opacity=(t>=w[1]-0.0)?1:0.55;});
   sub.style.opacity=Math.min(1,cl((t-s[0])/0.1)*3,cl((s[1]-t)/0.1)*3);} else {sub.style.opacity=0;lastSub=-1;}
 };'''%(json.dumps(GR,ensure_ascii=False),json.dumps(SW,ensure_ascii=False))
-open('b177_overlay.html','w',encoding='utf-8').write(f'<!doctype html><html><head><meta charset="utf-8"><style>{css}</style></head><body>{DEFS}{html}<div id="sub"></div><script>{js}</script></body></html>')
+open('b177c_overlay.html','w',encoding='utf-8').write(f'<!doctype html><html><head><meta charset="utf-8"><style>{css}</style></head><body>{DEFS}{html}<div id="sub"></div><script>{js}</script></body></html>')
 print('ok',END)
