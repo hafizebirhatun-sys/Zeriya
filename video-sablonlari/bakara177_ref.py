@@ -108,7 +108,7 @@ css=open('fonts/local.css').read()+open('fonts/local2.css').read()+open('fonts/l
 .stamp.g{color:#ffc65c;font-size:60px;-webkit-text-stroke:2px #3a2503}
 .pill{position:absolute;top:760px;padding:8px 34px;border-radius:40px;background:#fff;font:500 50px 'Oswald';color:#1d1208;box-shadow:0 8px 22px rgba(0,0,0,.35)}
 #sub{position:absolute;left:50px;right:160px;top:1262px;text-align:center;font:500 64px/1.1 'Oswald';color:#fff;text-shadow:0 3px 14px rgba(0,0,0,.65),0 0 3px rgba(0,0,0,.5);opacity:0}
-#sub b{font-weight:700;color:#ffc65c}#sub s{text-decoration:none;opacity:.55}
+#sub b{font-weight:700;color:#ffe100}#sub s{text-decoration:none;opacity:.55}
 .strike{position:absolute;height:9px;background:#ff4a3d;border-radius:5px;transform-origin:left}
 '''
 js='''const EV=%s,CH=%s;
