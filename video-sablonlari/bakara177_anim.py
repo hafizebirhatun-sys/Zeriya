@@ -57,9 +57,9 @@ for a,b,t in SUBS:
     SW.append([a,b,tt])
 css=open('fonts/local.css').read()+open('fonts/local2.css').read()+'''
 *{margin:0;padding:0;box-sizing:border-box}html,body{width:1080px;height:1920px;overflow:hidden;background:transparent}
-.grp{position:absolute;left:40px;width:1000px;top:260px;display:flex;flex-wrap:wrap;justify-content:center;gap:22px 20px;opacity:0}
+.grp{position:absolute;left:40px;width:1000px;top:400px;display:flex;flex-wrap:wrap;justify-content:center;gap:22px 20px;opacity:0}
 .chip{position:relative;display:flex;align-items:center;gap:14px;padding:12px 30px 12px 22px;border-radius:22px;border:6px solid #2a160a;background:#fff3da;box-shadow:9px 9px 0 #2a160a;font:800 54px/1 'Baloo 2';color:#2a160a;opacity:0;white-space:nowrap}
-.chip.ok{background:#35e06f}.chip.ok:nth-of-type(5n+2){background:#4dd8ff}.chip.ok:nth-of-type(5n+3){background:#ff7ad9}.chip.ok:nth-of-type(5n+4){background:#ffb020}.chip.ok:nth-of-type(5n+5){background:#b388ff}.chip.bad{background:#ff4d5e}.chip.bad span{color:#fff}.chip.gold{background:#ffe100}.chip.plain{background:#ffffff}
+.chip.ok{background:#35e06f}.chip.ok:nth-of-type(5n+2){background:#4dd8ff}.chip.ok:nth-of-type(5n+3){background:#ff7ad9}.chip.ok:nth-of-type(5n+4){background:#ffb020}.chip.ok:nth-of-type(5n+5){background:#b388ff}.chip.bad{background:#ff4d5e}.chip.bad span{color:#fff}.chip.gold{background:#ffe100}.chip.plain{background:#6fe3ff}
 .chip.big{font-size:96px;padding:16px 44px;border-radius:30px;box-shadow:12px 12px 0 #2a160a}
 .chip.plain:not(.big){padding:12px 30px}
 .ic{width:56px;height:56px;flex:none}.big .ic{width:84px;height:84px}
