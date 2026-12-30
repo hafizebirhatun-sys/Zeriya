@@ -78,7 +78,7 @@ for y in range(1920):
         d=min(1,((x-540)**2+(y-700)**2)**.5/1300); px[x,y]=(int(253-14*d),int(245-34*d),int(224-62*d))
 img.save('ornek/cream.png')
 mk=Image.new('L',(1320,1320),0);ImageDraw.Draw(mk).ellipse((0,0,1319,1319),fill=255);mk.resize((330,330),Image.LANCZOS).save('ornek/mask.png')
-fc=("[0:v]split=4[a][b][c][d];[b]boxblur=26:2,eq=brightness=-0.10[bl];[c]hue=s=0,eq=contrast=1.1[gr];"
+fc=("[0:v]split=4[a][b][c][d];[b]eq=brightness=-0.14:contrast=0.95[bl];[c]hue=s=0,eq=contrast=1.1[gr];"
  f"[a][bl]overlay=enable='{sel(BLUR)}'[x1];[x1][gr]overlay=enable='{sel(GRAY)}'[x2];[x2][1:v]overlay=enable='{sel(CREAM)}'[x3];"
  "[d]crop=600:600:240:640,scale=330:330,format=rgba[f];[f][2:v]alphamerge[fa];"
  f"[x3][fa]overlay=700:330:enable='{sel(CREAM)}'[o]")
