@@ -28,6 +28,28 @@ for f,k,dur in CLIPS:
         for c0,c1 in cut:
             iv.append((k,cur,c0));cur=c1
         iv.append((k,cur,b))
+# birleşik zaman çizgisinde ikinci geçiş: nefesli/sınırdaki boşlukları da ~0,10 sn'ye indir
+ENV={}
+for f,k,dur in CLIPS:
+    wv=wave.open('/tmp/claude-0/-home-user-Zeriya/cc4715fe-f315-5271-8587-33af6c547878/scratchpad/m/a%s.wav'%k);A=np.frombuffer(wv.readframes(wv.getnframes()),dtype=np.int16).astype(np.float32)/32768
+    e=np.array([np.sqrt((A[i:i+320]**2).mean()) for i in range(0,len(A)-320,320)])
+    ENV[k]=np.array([np.median(e[max(0,i-2):i+3]) for i in range(len(e))])
+fr=[(k,i) for k,a,b in iv for i in range(round(a/0.02),min(round(b/0.02),len(ENV[k])))]
+q=[ENV[k][i]<0.055 for k,i in fr];keep=[True]*len(fr);i=0
+while i<len(fr):
+    if q[i]:
+        j=i
+        while j<len(fr) and q[j]: j+=1
+        if j-i>6:
+            for z in range(i+3,j-2): keep[z]=False
+        i=j
+    else: i+=1
+iv=[]
+for (k,i),kp in zip(fr,keep):
+    if not kp: continue
+    if iv and iv[-1][0]==k and iv[-1][2]==i: iv[-1][2]=i+1
+    else: iv.append([k,i,i+1])
+iv=[(k,round(a*0.02,2),round(b*0.02,2)) for k,a,b in iv if b-a>=3]
 mp=[];pos=0
 for k,a,b in iv: mp.append((k,a,b,pos)); pos+=b-a
 TOTAL=pos

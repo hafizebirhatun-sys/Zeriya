@@ -12,12 +12,12 @@ def M(k,t):
     return last[-1] if last else END
 # grup: (klip, bas, bit, [(metin, tür, zaman, çarpı_zamanı|None)], büyük_mü)
 G=[('9691',4.5,9.2,[("DİNDAR",'gold',6.3,None),("YANLIŞ ŞEYLER",'bad',7.6,8.4)],True),
-('9691',9.5,17.9,[("KAPALI",'ok',9.5,None),("NAMAZ",'ok',10.4,None),("SAKAL",'ok',11.6,None),("HATİM",'ok',13.2,None),("SOSYAL MEDYA",'ok',14.2,None)],False),
+('9691',9.5,17.9,[("DİNDAR SANILAN ŞEYLER",'gold',9.4,None),("KAPALI",'ok',9.5,None),("NAMAZ",'ok',10.4,None),("SAKAL",'ok',11.6,None),("HATİM",'ok',13.2,None),("SOSYAL MEDYA",'ok',14.2,None)],False),
 ('9691',18.1,23.4,[("BORCUNU ÖDEMİYOR",'bad',19.6,None),("SÖZÜNÜ TUTMUYOR",'bad',21.9,None)],False),
 ('9691',23.5,27.2,[("DİNDAR?",'gold',24.0,None),("HAYIR",'bad',26.2,None)],True),
 ('9696',4.4,10.2,[("BAKARA 177",'gold',5.3,None)],True),
 ('9696',10.4,20.9,[("KIBLE TARTIŞMASI",'plain',11.9,None),("DOĞU",'plain',18.3,20.0),("BATI",'plain',19.0,20.25)],False),
-('9696',21.0,28.9,[("ASIL İYİLİK",'gold',21.0,None),("AHİRET",'ok',23.0,None),("KİTAP",'ok',23.7,None),("PEYGAMBERLER",'ok',24.4,None),("YETİM",'ok',25.7,None),("YOKSUL",'ok',26.2,None),("YOLCU",'ok',26.7,None),("İSTEYEN",'ok',27.7,None)],False),
+('9696',21.0,28.9,[("GERÇEK DİNDARLIK",'gold',21.0,None),("AHİRET",'ok',23.0,None),("KİTAP",'ok',23.7,None),("PEYGAMBERLER",'ok',24.4,None),("YETİM",'ok',25.7,None),("YOKSUL",'ok',26.2,None),("YOLCU",'ok',26.7,None),("İSTEYEN",'ok',27.7,None)],False),
 ('9696',29.0,36.0,[("NAMAZ",'ok',32.1,None),("+",'plain',32.8,None),("YETİM",'ok',33.1,None)],True),
 ('9696',36.3,42.9,[("ŞEKİL",'bad',36.7,37.3),("NAMAZ",'ok',38.6,None),("ORUÇ",'ok',39.1,None),("HAC",'ok',39.6,None),("NE YAPTIRDI?",'gold',40.4,None)],False)]
 GR=[];html='';ci=0
@@ -47,7 +47,7 @@ for gi,(k,a,b,chips,big) in enumerate(G):
         if kind=='ok': ic='<svg class="ic" viewBox="0 0 60 60"><circle cx="30" cy="30" r="27" fill="#2a160a" stroke="#2a160a" stroke-width="5"/><path class="ck" pathLength="1" d="M16 31 L26 41 L45 18" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>'
         if kind=='bad': ic='<svg class="ic" viewBox="0 0 60 60"><circle cx="30" cy="30" r="27" fill="#2a160a" stroke="#2a160a" stroke-width="5"/><path class="ck" pathLength="1" d="M19 19 L41 41 M41 19 L19 41" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round"/></svg>'
         xs='<svg class="xs" viewBox="0 0 100 100" preserveAspectRatio="none"><path class="xp" pathLength="1" d="M4 8 L96 92" stroke="#ff1744" stroke-width="8" stroke-linecap="round" fill="none"/><path class="xp" pathLength="1" d="M96 8 L4 92" stroke="#ff1744" stroke-width="8" stroke-linecap="round" fill="none"/></svg>' if x else ''
-        inner+=f'<div class="chip {kind}{" big" if big else ""}" id="c{ci}">{ic}<span>{tx}</span>{xs}</div>'; ci+=1
+        inner+=f'<div class="chip {kind}{" big" if big else ""}" id="c{ci}">{ic}<span>{tx}</span>{xs}</div>'+('<div style="flex-basis:100%;height:0;margin-top:-22px"></div>' if tx in ("DİNDAR SANILAN ŞEYLER","GERÇEK DİNDARLIK") else ''); ci+=1
     html+=f'<div class="grp" id="g{gi}">{inner}</div>'
 # altyazı: kelime başına zaman (harf uzunluğuna göre)
 SW=[]
