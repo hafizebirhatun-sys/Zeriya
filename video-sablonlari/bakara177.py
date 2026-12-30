@@ -5,7 +5,7 @@ from themes import DEFS,noise,torn
 U='/root/.claude/uploads/cc4715fe-f315-5271-8587-33af6c547878/'
 CLIPS=[('119e4deb-IMG_9691.mp4','9691',28.3),('60931550-IMG_9696.mp4','9696',42.9)]
 TR=json.load(open('/tmp/claude-0/-home-user-Zeriya/cc4715fe-f315-5271-8587-33af6c547878/scratchpad/m/tr.json'))
-GAP,PRE,POST=0.40,0.12,0.18
+GAP,PRE,POST=0.16,0.07,0.10
 iv=[]
 for f,k,dur in CLIPS:
     ws=[w for s in TR[k] for w in s[3]]
