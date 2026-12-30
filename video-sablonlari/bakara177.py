@@ -50,6 +50,8 @@ for (k,i),kp in zip(fr,keep):
     if iv and iv[-1][0]==k and iv[-1][2]==i: iv[-1][2]=i+1
     else: iv.append([k,i,i+1])
 iv=[(k,round(a*0.02,2),round(b*0.02,2)) for k,a,b in iv if b-a>=3]
+import math
+iv=[(k,a,a+math.ceil((b-a)*30-1e-6)/30) for k,a,b in iv]  # tam kareye oturt (yazı/ses kayması olmasın)
 mp=[];pos=0
 for k,a,b in iv: mp.append((k,a,b,pos)); pos+=b-a
 TOTAL=pos

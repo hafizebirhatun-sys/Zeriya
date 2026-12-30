@@ -11,7 +11,7 @@ def M(k,t):
     last=[p+b-a for kk,a,b,p in MP if kk==k and b<t]
     return last[-1] if last else END
 # grup: (klip, bas, bit, [(metin, tür, zaman, çarpı_zamanı|None)], büyük_mü)
-G=[('9691',4.5,9.2,[("DİNDAR",'gold',6.3,None),("YANLIŞ ŞEYLER",'bad',7.6,8.4)],True),
+G=[('9691',4.5,9.2,[("DİNDARLIĞI",'gold',4.75,None),("YANLIŞ",'bad',5.35,None),("BİLİYORUZ",'gold',5.95,None)],True),
 ('9691',9.5,17.9,[("DİNDAR SANILAN ŞEYLER",'gold',9.4,None),("KAPALI",'ok',9.5,None),("NAMAZ",'ok',10.4,None),("SAKAL",'ok',11.6,None),("HATİM",'ok',13.2,None),("SOSYAL MEDYA",'ok',14.2,None)],False),
 ('9691',18.1,23.4,[("BORCUNU ÖDEMİYOR",'bad',19.6,None),("SÖZÜNÜ TUTMUYOR",'bad',21.9,None)],False),
 ('9691',23.5,27.2,[("DİNDAR?",'gold',24.0,None),("HAYIR",'bad',26.2,None)],True),
@@ -66,6 +66,7 @@ css=open('fonts/local.css').read()+open('fonts/local2.css').read()+'''
 .xs{position:absolute;left:-4%;top:-8%;width:108%;height:116%;pointer-events:none}
 #sub{position:absolute;left:40px;right:150px;top:1285px;text-align:center;font:800 62px/1.12 'Baloo 2';color:#fff;-webkit-text-stroke:12px #1a0f08;paint-order:stroke fill;opacity:0;filter:drop-shadow(0 6px 8px rgba(0,0,0,.5))}
 #sub .w{display:inline-block;margin:0 .26em;transition:none}
+#g0 .chip.big{font-size:84px;padding:14px 32px;gap:12px}#g0 .ic{width:72px;height:72px}
 '''
 js='''const GR=%s,SW=%s;
 window.ready=document.fonts.ready.then(()=>{document.querySelectorAll('.ck,.xp').forEach(p=>{p.style.strokeDasharray=1;p.style.strokeDashoffset=1;});});
