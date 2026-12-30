@@ -11,7 +11,23 @@ for f,k,dur in CLIPS:
     ws=[w for s in TR[k] for w in s[3]]
     groups=[[ws[0]]]
     for w in ws[1:]: (groups[-1].append(w) if w[1]-groups[-1][-1][2]<=GAP else groups.append([w]))
-    iv+=[(k,max(0,g[0][1]-PRE),min(dur,g[-1][2]+POST)) for g in groups]
+    base=[(k,max(0,g[0][1]-PRE),min(dur,g[-1][2]+POST)) for g in groups]
+    import wave,numpy as np
+    wv=wave.open('/tmp/claude-0/-home-user-Zeriya/cc4715fe-f315-5271-8587-33af6c547878/scratchpad/m/a%s.wav'%k);A=np.frombuffer(wv.readframes(wv.getnframes()),dtype=np.int16).astype(np.float32)/32768
+    H=320;E=np.array([np.sqrt((A[i:i+H]**2).mean()) for i in range(0,len(A)-H,H)])  # 20 ms
+    for _,a,b in base:
+        i0,i1=int(a/0.02),int(b/0.02);cut=[];i=i0
+        while i<i1:
+            if E[i]<0.045:
+                j=i
+                while j<i1 and E[j]<0.045: j+=1
+                if (j-i)*0.02>=0.22: cut.append((i*0.02+0.07,j*0.02-0.07))
+                i=j
+            else: i+=1
+        cur=a
+        for c0,c1 in cut:
+            iv.append((k,cur,c0));cur=c1
+        iv.append((k,cur,b))
 mp=[];pos=0
 for k,a,b in iv: mp.append((k,a,b,pos)); pos+=b-a
 TOTAL=pos
