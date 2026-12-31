@@ -1,0 +1,69 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="local2.css"><link rel="stylesheet" href="local.css"><style>
+html,body{margin:0;background:#000}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:radial-gradient(ellipse at 40% 40%,#5a3d27 0%,#3a2617 60%,#21140b 100%);font-family:"EB Garamond",serif;color:#f6ecd2}
+svg{position:absolute;left:0;top:0}
+.cap{position:absolute;left:70px;right:70px;text-align:center;font-weight:700;font-size:82px;line-height:1.22;opacity:0;text-shadow:0 4px 18px rgba(0,0,0,.6)}
+.cap.q{font-style:italic;font-weight:500;font-size:88px}
+.cap.v{font-weight:500;font-size:70px}.hl{color:#f0a58c}
+.cap.s{font-family:"Caveat",cursive;font-size:66px;color:#f0a58c}
+</style></head><body><div id="stage"><svg width="1080" height="1920" viewBox="0 0 1080 1920" id="svg"></svg><div id="caps"></div></div><script>
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const E=x=>1-Math.pow(1-clamp(x),3);const IO=x=>{x=clamp(x);return x*x*(3-2*x)};
+const rng=s=>{let a=s;return()=>(a=(a*1664525+1013904223)%4294967296)/4294967296};
+// [başla,bitir,top,html,sınıf]
+const CAPS=[
+[-1,2.6,330,'Bu, birinin <span class="hl">kalbi.</span>',''],
+[2.8,5.4,330,'Sen sadece<br>bir cümle söyledin.',''],
+[5.6,9.4,330,'“Sen zaten<br>hep böylesin.”','q'],
+[9.6,12.2,330,'“Şaka yaptım ya.”','q'],
+[12.5,17.0,330,'“Özür dilerim.”','q'],
+[17.4,21.8,300,'Affedildin belki.<br>Ama <span class="hl">iz kaldı.</span>',''],
+[22.2,30,560,'“Güzel bir söz ve bağışlama,<br>ardından incitme gelen<br>sadakadan daha hayırlıdır.”','v'],
+[23.2,30,980,'Bakara 263','s'],
+[24.4,30,1340,'En son kimin kâğıdını<br><span class="hl">buruşturdun?</span>',''],
+];
+const capsEl=document.getElementById('caps');CAPS.forEach((c,i)=>{const d=document.createElement('div');d.className='cap '+c[4];d.style.top=c[2]+'px';d.innerHTML=c[3];d.id='c'+i;capsEl.appendChild(d)});
+// kâğıt: üçgen ağ
+const NX=8,NY=11,W=680,H=920,CX=540,CY=1150,R=rng(11);const P=[];
+for(let j=0;j<=NY;j++)for(let i=0;i<=NX;i++){const ex=i==0||i==NX,ey=j==0||j==NY;
+ const fx=-W/2+W*i/NX+(ex?0:(R()-.5)*W/NX*.8),fy=-H/2+H*j/NY+(ey?0:(R()-.5)*H/NY*.8);
+ const a=Math.atan2(fy/H,fx/W)+(R()-.5)*1.3,r=(ex||ey)?150+R()*60:30+R()*150;
+ P.push({fx,fy,bx:Math.cos(a)*r,by:Math.sin(a)*r,z:(R()-.5)*2,d:R()*.3})}
+const id=(i,j)=>j*(NX+1)+i;const T=[];
+for(let j=0;j<NY;j++)for(let i=0;i<NX;i++){const a=id(i,j),b=id(i+1,j),c=id(i+1,j+1),d=id(i,j+1);
+ (R()<.5?[[a,b,c],[a,c,d]]:[[a,b,d],[b,c,d]]).forEach(t=>T.push({v:t,s:R()-.5,o:R()}))}
+function pos(c){return P.map(p=>{const k=IO((c-p.d*.6)/(1-p.d*.6));return[p.fx+(p.bx-p.fx)*k+(1-k)*p.z*3*c,p.fy+(p.by-p.fy)*k]})}
+// düz kâğıt üzerindeki (x,y) noktasını ağ ile birlikte taşı
+function warp(x,y,Q){let best,bm=-1e9;for(const t of T){const[a,b,c]=t.v.map(v=>P[v]);
+ const den=(b.fy-c.fy)*(a.fx-c.fx)+(c.fx-b.fx)*(a.fy-c.fy);
+ const l1=((b.fy-c.fy)*(x-c.fx)+(c.fx-b.fx)*(y-c.fy))/den,l2=((c.fy-a.fy)*(x-c.fx)+(a.fx-c.fx)*(y-c.fy))/den,l3=1-l1-l2,m=Math.min(l1,l2,l3);
+ if(m>bm){bm=m;best=[t.v,l1,l2,l3];if(m>=0)break}}
+ const[v,l1,l2,l3]=best;return[0,1].map(k=>l1*Q[v[0]][k]+l2*Q[v[1]][k]+l3*Q[v[2]][k])}
+const heart=[];for(let n=0;n<=90;n++){const u=n/90*Math.PI*2;heart.push([13*16*Math.pow(Math.sin(u),3),-13*(13*Math.cos(u)-5*Math.cos(2*u)-2*Math.cos(3*u)-Math.cos(4*u))])}
+const hex=v=>Math.round(clamp(v,0,255));
+function setT(t){
+ const crumple=t<5.8?0:t<13.4?IO((t-5.8)/1.1)*.45+IO((t-7.2)/1.3)*.55:1-IO((t-13.4)/3.2);
+ const mark=IO((t-6)/2); // bir kez buruşan kâğıtta iz kalır
+ const Q=pos(crumple);
+ const zoom=1+.22*IO((t-17.2)/3)-.22*IO((t-21.6)/1.2);
+ const shake=(t>5.8&&t<8.6)||(t>13.6&&t<16.4)?Math.sin(t*31)*4:0;
+ const dim=1-.86*IO((t-21.6)/1.0);
+ let s=`<g transform="translate(${CX+shake},${CY}) scale(${zoom})" opacity="${dim}">`;
+ s+=`<ellipse cx="${30}" cy="${H/2*(1-crumple)+200*crumple}" rx="${W*.55*(1-crumple)+210*crumple}" ry="${40+20*crumple}" fill="#000" opacity=".3" style="filter:blur(22px)"/>`;
+ const order=T.map((x,i)=>i).sort((a,b)=>T[a].o-T[b].o);
+ order.forEach(i=>{const tr=T[i];const l=tr.s*(crumple*120+mark*(1-crumple)*34)+(tr.v.reduce((m,v)=>m+P[v].z,0))*crumple*14-crumple*14;
+  const col=`rgb(${hex(244+l)},${hex(239+l)},${hex(226+l)})`;const pts=tr.v.map(v=>Q[v].map(n=>n.toFixed(1)).join(',')).join(' ');
+  s+=`<polygon points="${pts}" fill="${col}" stroke="${col}" stroke-width="1.5" stroke-linejoin="round"/>`});
+ const hp=heart.map(p=>warp(p[0],p[1],Q).map(n=>n.toFixed(1)).join(',')).join(' ');
+ const beat=t<5.4?1+.035*Math.max(0,Math.sin(t*5.2)):1;
+ s+=`<g transform="scale(${beat})"><polygon points="${hp}" fill="#b5392b" opacity=".92" stroke="#7a2015" stroke-width="5" stroke-linejoin="round"/></g>`;
+ // kırışık çizgileri
+ const cr=mark*(.55-.2*crumple);
+ if(cr>0)T.forEach((tr,i)=>{if(i%2)return;const a=Q[tr.v[0]],b=Q[tr.v[1+(i%4)/2]];
+  s+=`<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="#6f6252" stroke-width="2.5" opacity="${cr*(.4+tr.o*.6)}"/><line x1="${a[0]+3}" y1="${a[1]+3}" x2="${b[0]+3}" y2="${b[1]+3}" stroke="#fff" stroke-width="2" opacity="${cr*.7}"/>`});
+ s+='</g>';
+ document.getElementById('svg').innerHTML=s;
+ CAPS.forEach((c,i)=>{const d=document.getElementById('c'+i);const o=Math.min(clamp((t-c[0])/.45),clamp((c[1]-t)/.35));d.style.opacity=o;d.style.transform=`translateY(${(1-o)*24}px)`});
+}
+window.TOTAL=28;document.fonts.ready.then(()=>setT(0));
+</script></body></html>
