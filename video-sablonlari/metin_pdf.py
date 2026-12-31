@@ -12,7 +12,7 @@ for i,l in enumerate(open(f)):
         t=c['text'].strip(); s=t.find('**"')
         if s<0 or s>200 or (s and t[s-1]!='\n'): continue
         t=t[s:]
-        t=re.split(r'\n\n(?=\*\*Çekim|Son cümleni|Çekerken kameraya|Çay kısmı|"Geçen gün|"Ben de dedim"|"Ben bilirim"|Son iki kelime|Bunu da video)',t)[0]
+        t=re.split(r'\n\n(?=\*\*Çekim|Son cümleni|Çekerken kameraya|Çay kısmı|"Geçen gün|"Ben de dedim"|"Ben bilirim"|Son iki kelime|Bunu da video|Sondaki soru)',t)[0]
         title=t.split('\n')[0].strip('*" ')
         key=title+('|'+re.search(r'Bugünün ayeti: (.*)',t).group(1) if 'Bugünün ayeti' in t else '')
         items.pop(key,None); items[key]=(title,t[t.find('\n'):].strip())
