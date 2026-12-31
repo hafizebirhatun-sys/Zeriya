@@ -6,16 +6,19 @@ f=glob.glob('/root/.claude/projects/-home-user-Zeriya/cc4715fe-*.jsonl')[0]
 items={}
 for i,l in enumerate(open(f)):
     d=json.loads(l)
-    if d.get('type')!='assistant' or not 811<=i<=1502: continue
+    if d.get('type')!='assistant' or i<811: continue
     for c in d['message'].get('content',[]):
         if c.get('type')!='text': continue
         t=c['text'].strip(); s=t.find('**"')
         if s<0 or s>200 or (s and t[s-1]!='\n'): continue
         t=t[s:]
-        t=re.split(r'\n\n(?=\*\*Çekim|Son cümleni|Çekerken kameraya|Çay kısmı|"Geçen gün|"Ben de dedim"|"Ben bilirim")',t)[0]
+        t=re.split(r'\n\n(?=\*\*Çekim|Son cümleni|Çekerken kameraya|Çay kısmı|"Geçen gün|"Ben de dedim"|"Ben bilirim"|Son iki kelime|Bunu da video)',t)[0]
         title=t.split('\n')[0].strip('*" ')
         key=title+('|'+re.search(r'Bugünün ayeti: (.*)',t).group(1) if 'Bugünün ayeti' in t else '')
         items.pop(key,None); items[key]=(title,t[t.find('\n'):].strip())
+# yalnız dosyada duran bahane serisi metinleri
+for x in re.split(r'^# ',Path('icerikler/15_bahane_serisi.md').read_text(),flags=re.M)[1:]:
+    t,b=x.split('\n',1); items.setdefault(t,(t,b.strip()))
 t,b=items['Sevdiğini Kurtaramadığında']
 a=b.index('Kurtaramadıklarınız için')
 items['Sevdiğini Kurtaramadığında']=(t,b[:a]+'Kurtaramadıklarınız için kendinize kızmayın. Onlar hâlâ yaşıyorsa hikâye bitmedi. Elinizde hâlâ onların adıyla açtığınız o el var.\n\n**Vazgeçme. Yalvar.**')
