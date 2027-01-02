@@ -9,11 +9,13 @@ for i,l in enumerate(open(f)):
     if d.get('type')!='assistant' or i<811: continue
     for c in d['message'].get('content',[]):
         if c.get('type')!='text': continue
-        t=c['text'].strip(); s=t.find('**"')
-        if s<0 or s>200 or (s and t[s-1]!='\n'): continue
+        t=c['text'].strip(); x=re.search(r'^\*\*"[^*\n]+"\*\*(?: \([^)\n]*\))?[ \t]*$',t,re.M); s=x.start() if x else -1
+        if s<0 or s>450 or (s and t[s-1]!='\n'): continue
         t=t[s:]
-        t=re.split(r'\n\n(?=\*\*Çekim|Son cümleni|Çekerken kameraya|Çay kısmı|"Geçen gün|"Ben de dedim"|"Ben bilirim"|Son iki kelime|Bunu da video|Sondaki soru)',t)[0]
-        title=t.split('\n')[0].strip('*" ')
+        t=re.split(r'\n\n(?=\*\*Çekim|Son cümleni|Çekerken kameraya|Çay kısmı|"Geçen gün|"Ben de dedim"|"Ben bilirim"|Son iki kelime|Bunu da video|Sondaki soru|Yaklaşık|Ayet Kâf|İsimler örnek|Ekran görüntüsündeki)',t)[0]
+        m=re.match(r'\*\*"([^*\n]+)"\*\*(?: \([^)\n]*\))?\s*\n',t)
+        if not m: continue
+        title=m.group(1)
         key=title+('|'+re.search(r'Bugünün ayeti: (.*)',t).group(1) if 'Bugünün ayeti' in t else '')
         items.pop(key,None); items[key]=(title,t[t.find('\n'):].strip())
 # yalnız dosyada duran bahane serisi metinleri

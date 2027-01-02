@@ -59,3 +59,25 @@ Yani kolaylık şu an yanında. Bak bakalım, neresinde?"
 Ve kurtarıldı. (Enbiyâ, 87–88)
 Bazen dua, istemeden önce itiraftır."
 
+# Duyduk Ama Karışmadık
+
+Gece üst kattan bir ses geliyor.
+Bir kapı, bir çığlık, sonra sessizlik.
+Televizyonun sesini biraz daha açıyoruz.
+
+"Karı koca arasına girilmez."
+"Vardır bir sebebi."
+"Döner, barışırlar."
+
+Oysa o kadın gitmek istedi, "Yuvanı yıkma" dedik.
+Morluğunu sakladı, "Sabret" dedik.
+Sonra bir haber çıktı.
+"Çok iyi bir aileydi" dedik.
+
+Hiçbir söz, hiçbir reddediliş, hiçbir öfke
+bir cana kıymanın sebebi olamaz.
+"Kim bir cana kıyarsa, bütün insanları öldürmüş gibidir." (Mâide, 32)
+
+Bir kapıyı çalmak, bir numarayı aramak karışmak değil.
+**Ses duyuyorsan 112'yi ara.**
+
