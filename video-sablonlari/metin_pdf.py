@@ -17,7 +17,7 @@ for i,l in enumerate(open(f)):
         key=title+('|'+re.search(r'Bugünün ayeti: (.*)',t).group(1) if 'Bugünün ayeti' in t else '')
         items.pop(key,None); items[key]=(title,t[t.find('\n'):].strip())
 # yalnız dosyada duran bahane serisi metinleri
-for x in re.split(r'^# ',Path('icerikler/15_bahane_serisi.md').read_text(),flags=re.M)[1:]:
+for x in re.split(r'^# ',Path('icerikler/15_bahane_serisi.md').read_text()+Path('icerikler/16_reels.md').read_text(),flags=re.M)[1:]:
     t,b=x.split('\n',1); items.setdefault(t,(t,b.strip()))
 t,b=items['Sevdiğini Kurtaramadığında']
 a=b.index('Kurtaramadıklarınız için')
