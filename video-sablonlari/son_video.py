@@ -22,13 +22,20 @@ for i,(t,s) in enumerate(cap):
     e=cap[i+1][0] if i+1<len(cap) else END
     lst+=[f"file '{i:02d}.png'",f'duration {e-t:.3f}']
 (W/'l.txt').write_text('\n'.join(lst+[f"file '{len(cap)-1:02d}.png'"])+'\n')
+import baslik_bayram; baslik_bayram.kareler(W/'baslik2')
+# başlık ekrandayken alt yazı gösterilmez
+bas=4.54; lst=["file 'bos.png'",f'duration {bas:.3f}']
+for i,(t,s) in enumerate(cap):
+    e=cap[i+1][0] if i+1<len(cap) else END
+    if e>bas: lst+=[f"file '{i:02d}.png'",f'duration {e-max(t,bas):.3f}']
+(W/'l.txt').write_text('\n'.join(lst+[f"file '{len(cap)-1:02d}.png'"])+'\n')
 # kesim ve renk zinciri cut_hd.py'den
 c=(S/'v'/'cut_hd.py').read_text(); c=c[:c.rindex('render([')]
 c=c.replace("    cmd+=['-filter_complex'","    return cmd,fc\n    cmd+=['-filter_complex'")
 ns={}; exec(c,ns)
 cmd,fc=ns['render'](['9780','9783','9786'],'x')
 fc[-1]=fc[-1].replace('setsar=1[v]','setsar=1[renk]')
-cmd+=['-f','concat','-safe','0','-i',str(W/'l.txt'),'-framerate','60','-i',str(S/'alt'/'baslik'/'%04d.png')]
+cmd+=['-f','concat','-safe','0','-i',str(W/'l.txt'),'-framerate','60','-i',str(W/'baslik2'/'%04d.png')]
 fc+=["[renk]split[p][q]","[p]trim=0:66.7,setpts=PTS-STARTPTS[v0]","[q]trim=start=67.95,setpts=PTS-STARTPTS[v1]",
      "[a]asplit[r][s]","[r]atrim=0:66.7,asetpts=PTS-STARTPTS,afade=t=out:st=66.688:d=0.012[a0]","[s]atrim=start=67.95,asetpts=PTS-STARTPTS,afade=t=in:d=0.012[a1]",
      "[v0][a0][v1][a1]concat=n=2:v=1:a=1[j][au]","[3:v]fps=60,format=rgba[sub]","[j][sub]overlay=0:1100:eof_action=repeat[k]",
@@ -41,7 +48,7 @@ for i,(a0,b0) in enumerate(K):
     fc+=[f"[tv{i}]trim=start={a0}:end={b0},setpts=PTS-STARTPTS[kv{i}]",
          f"[ta{i}]atrim=start={a0}:end={b0},asetpts=PTS-STARTPTS,afade=t=in:d=0.012,afade=t=out:st={b0-a0-0.012:.3f}:d=0.012[ka{i}]"]
 fc+=[''.join(f"[kv{i}][ka{i}]" for i in range(n))+f"concat=n={n}:v=1:a=1[v][son]"]
-out=str(H/'ornek'/'sadece_sorduk_son2.mp4')
+out=str(H/'ornek'/'sadece_sorduk_son3.mp4')
 cmd+=['-filter_complex',';'.join(fc),'-map','[v]','-map','[son]','-c:v','libx264','-preset','medium','-crf','18','-maxrate','7M','-bufsize','14M','-color_primaries','bt709','-color_trc','bt709','-colorspace','bt709','-c:a','aac','-b:a','192k','-movflags','+faststart',out]
 subprocess.run(cmd,check=True)
 subprocess.run(['ffprobe','-v','error','-show_entries','format=duration,size:stream=width,height,r_frame_rate','-of','compact',out])
